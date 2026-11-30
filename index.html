@@ -294,6 +294,33 @@ and two DKU UG students Lunyu Zhao and Yiyi Lu.
 
 <h2><a name = "rh"></a>Research Highlights</h2>
 
+<div id="agent-memory" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.5em 1em; padding: 0.2em 0.5em;">
+  <div style="flex: 0 1 350px; min-width: 0;">
+    <video width="350" height="197" controls playsinline preload="metadata"
+           poster="images/agent-memory-talk.jpg"
+           aria-label="Research talk: When Stored Evidence Stops Being Usable"
+           style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;">
+      <source src="images/agent-memory-talk.mp4" type="video/mp4" />
+      <a href="images/agent-memory-talk.mp4">Watch the research talk (MP4).</a>
+    </video>
+    <a href="images/agent-memory-overview.png" title="View Figure 1 at full size">
+      <img src="images/agent-memory-overview.png" width="350"
+           style="display: block; width: 100%; height: auto; margin-top: 0.5em;"
+           alt="Figure 1. The facts needed to answer stay fixed as unrelated conversations accumulate. The assistant may need more searches or may answer incorrectly." />
+    </a>
+  </div>
+  <div style="flex: 1 1 24em; min-width: 0;">
+    <h3>When Stored Evidence Stops Being Usable: Scale-Conditioned Evaluation of Agent Memory</h3>
+    <ul>
+      <li><p>We evaluate how well AI agents use long-term memory as their conversation histories grow. We add unrelated conversations while keeping each question and its supporting evidence fixed.</p></li>
+      <li><p>We check each answer and count the agent's memory lookups. This separates two kinds of failure: giving a wrong answer within the lookup budget and exceeding that budget.</p></li>
+      <li><p>On the longest LongMemEval histories we tested with Qwen3-8B, LiCoMemory answered more questions correctly overall than HippoRAG. HippoRAG answered more correctly within two lookups.</p></li>
+      <li><p>The paper was accepted to the NeurIPS 2026 Evaluations and Datasets Track.
+        <a href="https://arxiv.org/abs/2605.07313">Paper</a> &middot; <a href="https://github.com/AndyLu666/memory-at-scale">Code and evaluation data</a></p></li>
+    </ul>
+  </div>
+</div>
+
 <table class="imgtable">
 
   <tr>
