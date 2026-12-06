@@ -20,6 +20,7 @@ body { margin: 0; background: var(--page); color: var(--text); font-family: var(
 img, video { max-width: 100%; display: block; }
 a { color: var(--blue); text-decoration: none; text-underline-offset: 4px; }
 a:hover { color: var(--blue-dark); text-decoration: underline; }
+.link-arrow { display: inline-block; width: .9em; height: .9em; margin-left: 2px; vertical-align: -.08em; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
 button { font: inherit; }
 a, button, summary { -webkit-tap-highlight-color: transparent; }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #6e9bb6; outline-offset: 5px; border-radius: 2px; }
