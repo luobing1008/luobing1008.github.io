@@ -1,0 +1,38 @@
+/* The full bibliography shares the homepage typography in a full-width list. */
+:root { --nav-height: 0px; }
+.archive-header { padding: 24px 0 22px; border-bottom: 1px solid var(--line); }
+.archive-links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; margin-bottom: 24px; font-size: .875rem; }
+.archive-links a { display: inline-block; padding: 8px 0; }
+.archive-owner { color: var(--muted); font-size: .9375rem; margin-bottom: 4px; }
+.archive-header h1 { color: var(--blue); font-size: 2rem; line-height: 1.2; font-weight: 600; letter-spacing: -.03em; }
+.archive-intro { margin-top: 10px; }
+.archive-header .publication-note { margin: 8px 0 0; }
+.archive-content { padding: 22px 0 20px; }
+.publication-year { padding: 20px 0; border-top: 1px solid var(--line); }
+.publication-year:first-child { padding-top: 0; border-top: 0; }
+.year-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 4px; }
+.year-heading h2 { color: var(--blue); font-size: 1.5rem; }
+.year-heading > a { font-size: .75rem; color: var(--muted); padding: 6px 0; }
+.publications-page .publication { grid-template-columns: 94px minmax(0,1fr); gap: 18px; }
+.publications-page .publication > div:last-child { min-width: 0; overflow-wrap: anywhere; }
+.publications-page .venue { line-height: 1.4; }
+.archive-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; border-top: 1px solid var(--line); padding: 16px 0; font-size: .875rem; }
+.archive-footer a { padding: 8px 0; }
+@media (max-width: 760px) {
+  .archive-header { padding-top: 16px; padding-bottom: 18px; }
+  .archive-links { margin-bottom: 16px; }
+  .archive-header h1 { font-size: 1.75rem; }
+  .archive-content { padding-top: 16px; }
+  .publication-year { padding: 18px 0; }
+}
+@media (max-width: 480px) {
+  .publications-page .publication { grid-template-columns: 1fr; gap: 4px; }
+  .publications-page .venue { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+  .publications-page .citation-count { margin-top: 0; }
+}
+@media print {
+  .archive-links, .year-heading > a, .archive-footer { display: none; }
+  .archive-header { padding-top: 0; }
+  .publication-year { break-before: auto; }
+  .year-heading { break-after: avoid; }
+}
