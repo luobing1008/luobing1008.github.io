@@ -36,16 +36,16 @@ strong { font-weight: 600; }
 .preview-inner > span { display: flex; align-items: center; gap: 9px; }
 .preview-inner a { padding: 4px 0; }
 .preview-divider { color: #888; }
-.hero { display: grid; grid-template-columns: 164px minmax(0,1fr); align-items: center; gap: 32px; padding: 20px 0; }
+.hero { display: grid; grid-template-columns: 164px minmax(0,1fr); align-items: center; gap: 0 32px; padding: 20px 0; }
+.portrait { grid-row: span 2; }
 .hero-copy { min-width: 0; line-height: 1.45; }
 .hero h1 { font-size: 2.5rem; font-weight: 600; letter-spacing: -.035em; line-height: 1.2; margin-bottom: 8px; }
 .chinese-name { font-family: "Songti SC", "SimSun", serif; font-size: .65em; font-weight: 400; color: var(--muted); letter-spacing: .05em; margin-left: 12px; white-space: nowrap; }
 .position { font-weight: 500; }
 .university, .lab-name { margin-top: 2px; }
 .email { margin-top: 6px; }
-.profile-page { margin-top: 2px; font-size: .9375rem; }
-.profile-links { display: flex; flex-wrap: wrap; gap: 2px 20px; margin-top: 2px; }
-.profile-links a { font-size: .9375rem; padding: 3px 0; }
+.profile-links { grid-column: 2; display: flex; flex-wrap: wrap; gap: 2px 20px; margin-top: 2px; }
+.profile-links a { font-size: .9375rem; padding: 3px 0; white-space: nowrap; }
 .portrait img { width: 164px; height: 164px; border-radius: 50%; object-fit: cover; object-position: center 30%; }
 .site-header { position: sticky; top: 0; z-index: 5; background: #fff; }
 .header-inner nav { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -130,6 +130,9 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .publication-list { list-style: none; margin: 0; padding: 0; }
 .publication { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 24px; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .publication:last-child { border-bottom: none; padding-bottom: 0; }
+.publication-footer { display: flex; justify-content: flex-end; margin-top: 16px; }
+.publication-more { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 8px 16px; border: 1px solid var(--blue); border-radius: 4px; font-size: .9375rem; font-weight: 600; }
+.publication-more:hover { background: var(--soft); text-decoration: none; }
 .venue { color: var(--blue); font-size: .875rem; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding-top: 2px; }
 .venue span { color: var(--muted); font-size: .8125rem; }
 .publication h3 { font-size: 1rem; line-height: 1.5; font-weight: 600; margin-bottom: 3px; }
@@ -252,13 +255,13 @@ body.video-open { overflow: hidden; }
 }
 @media (max-width: 700px) {
   .container { padding-left: 20px; padding-right: 20px; }
-  .hero { grid-template-columns: clamp(84px,20vw,124px) minmax(0,1fr); gap: 20px; align-items: start; padding: 16px 0; }
+  .hero { grid-template-columns: clamp(84px,20vw,124px) minmax(0,1fr); gap: 0 20px; align-items: start; padding: 16px 0; }
   .hero h1 { font-size: 1.875rem; margin-bottom: 8px; }
   .chinese-name { margin-left: 8px; font-size: 1.0625rem; }
   .portrait img { width: 100%; height: auto; aspect-ratio: 1; }
-  .position, .university, .lab-name, .email, .profile-page, .profile-links a { font-size: .875rem; }
-  .profile-links { column-gap: 14px; }
-  nav a { font-size: .875rem; }
+  .portrait { grid-row: auto; }
+  .position, .university, .lab-name, .email { font-size: .875rem; }
+  .profile-links { grid-column: 1 / -1; column-gap: 12px; margin-top: 8px; }
   .introduction { padding: 16px 0; }
   .section { padding: 18px 0 20px; }
   .section-heading { flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
@@ -279,12 +282,13 @@ body.video-open { overflow: hidden; }
   .group-column-labels { display: none; }
   .person, .student-project-list > div { grid-template-columns: 1fr; gap: 5px; }
   .course-heading { flex-direction: column; gap: 2px; }
-  nav { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 0; }
-  nav a, nav a:first-child, nav a:last-child { text-align: center; }
+  nav { display: grid; grid-template-columns: repeat(4,minmax(max-content,1fr)); gap: 0; }
+  nav a, nav a:first-child, nav a:last-child { text-align: center; font-size: 1.0625rem; min-height: 52px; padding-left: 4px; padding-right: 4px; }
   nav a + a::before { left: 0; }
   nav a:nth-child(5)::before { display: none; }
 }
 @media (max-width: 480px) {
+  .publication-more { width: 100%; }
   .news-list li, .publication { grid-template-columns: 1fr; gap: 3px; }
   .teaching-grant-list li { grid-template-columns: 1fr; gap: 3px; }
   .image-dialog { width: calc(100% - 20px); padding: 12px; }
@@ -294,7 +298,7 @@ body.video-open { overflow: hidden; }
 }
 @media (max-width: 420px) {
   .container { padding-left: 16px; padding-right: 16px; }
-  .hero { grid-template-columns: 80px minmax(0,1fr); gap: 16px; }
+  .hero { grid-template-columns: 80px minmax(0,1fr); column-gap: 16px; }
   .hero h1 { font-size: 1.75rem; }
   .alumni-grid { grid-template-columns: 1fr; }
   .background-list > div { grid-template-columns: 82px minmax(0,1fr); gap: 12px; }
@@ -305,7 +309,8 @@ body.video-open { overflow: hidden; }
   .art-foot { margin-top: 12px; }
 }
 @media (max-width: 360px) {
-  nav { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .profile-links { column-gap: 10px; }
+  nav { grid-template-columns: repeat(3,minmax(max-content,1fr)); }
   nav a:nth-child(5)::before { display: block; }
   nav a:nth-child(3n + 1)::before { display: none; }
 }
@@ -316,7 +321,7 @@ body.video-open { overflow: hidden; }
   @page { margin: 15mm; }
   body { font-size: 11pt; background: white; }
   .container { max-width: none; padding: 0; }
-  .preview-bar, .site-header, .skip-link, .video-dialog, .image-dialog, .site-footer, .project-image, .section-action { display: none !important; }
+  .preview-bar, .site-header, .skip-link, .video-dialog, .image-dialog, .site-footer, .project-image, .section-action, .publication-footer { display: none !important; }
   .hero { padding: 0 0 20px; grid-template-columns: 110px minmax(0,1fr); gap: 26px; align-items: center; }
   .hero h1 { font-size: 26pt; }
   .chinese-name { display: inline; margin-left: 10px; }
