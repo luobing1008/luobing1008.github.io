@@ -51,7 +51,7 @@
   <main id="main" class="container">
     <section class="introduction" aria-label="Biography and research interests">
       <p class="bio">I am an Assistant Professor of Data and Computational Science at Duke Kunshan University, where I lead the Edge Intelligence Lab. My research focuses on <strong>federated and on-device learning, machine learning systems, and LLM-based AI agents</strong>. I combine algorithmic optimization, mechanism design, and real-world system deployment to develop efficient, privacy-preserving, and adaptive AI systems.</p>
-      <p class="bio">I received my Ph.D. from the University of Melbourne and subsequently conducted joint postdoctoral research at CUHK-Shenzhen and Yale University. I held a <a href="https://www.clarehall.cam.ac.uk/directory/bing-luo/">Visiting Fellowship at Clare Hall</a>, University of Cambridge, during my pre-tenure sabbatical in fall 2026. I also serve as an Honorary Assistant Professor at The University of Hong Kong and an Adjunct PhD Supervisor at Westlake University, and am a Senior Member of IEEE.</p>
+      <p class="bio">I received my Ph.D. from the University of Melbourne and then conducted joint postdoctoral research at CUHK-Shenzhen and Yale University. I held a <a href="https://www.clarehall.cam.ac.uk/directory/bing-luo/">Visiting Fellowship at Clare Hall</a>, University of Cambridge, during my pre-tenure sabbatical in fall 2026. I also serve as an Honorary Assistant Professor at The University of Hong Kong and an Adjunct PhD Supervisor at Westlake University, and am a Senior Member of IEEE.</p>
       <p class="recruiting-note" id="recruiting"><strong>Prospective PhD students and research assistants</strong> interested in edge AI or AI agents, please <a href="mailto:bl291@duke.edu?subject=Prospective%20Student%20%2F%20RA%20%2F%20Visiting%20Intern">email me</a> your CV and representative work.</p>
     </section>
 
@@ -345,6 +345,33 @@
                 </div>
               </div>
             </article>
+            <article class="project-card" id="time-varying-client-availability">
+              <a class="project-image" href="assets/fl-client-availability.png" data-image data-title="Time-Varying Client Availability — Figure 1, author manuscript" aria-label="Enlarge Figure 1 from the time-varying client availability manuscript">
+                <img src="assets/thumbnails/fl-client-availability-800.webp" srcset="assets/thumbnails/fl-client-availability-400.webp 400w, assets/thumbnails/fl-client-availability-800.webp 800w, assets/thumbnails/fl-client-availability-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Stacked bars showing how the proportions of available live-streaming clients vary by language and hour" width="1840" height="1085" loading="lazy" decoding="async">
+              </a>
+              <div class="project-body">
+                <p class="project-meta">IEEE ICDCS 2024 · IEEE TMC 2026</p>
+                <h4>Incentives for Time-Varying Client Availability</h4>
+                <p>Uses pricing incentives to adjust when clients are available so participation better represents the population and reduces training bias.</p>
+                <div class="resource-links">
+                  <a href="https://doi.org/10.1109/ICDCS60910.2024.00088" aria-label="ICDCS 2024 paper: Tackling System-Induced Bias in Federated Learning: A Pricing-Based Incentive Mechanism">ICDCS 2024</a>
+                  <a href="https://doi.org/10.1109/TMC.2025.3592202" aria-label="TMC 2026 paper: An Incentive Mechanism for Federated Learning With Time-Varying Client Availability">TMC 2026</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" id="fl-coalition-stability">
+              <a class="project-image" href="assets/fl-coalition-stability.png" data-image data-title="Stable Overlapping Coalitions — Figure 1" aria-label="Enlarge Figure 1 from the overlapping coalition paper">
+                <img src="assets/thumbnails/fl-coalition-stability-800.webp" srcset="assets/thumbnails/fl-coalition-stability-400.webp 400w, assets/thumbnails/fl-coalition-stability-800.webp 800w, assets/thumbnails/fl-coalition-stability-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Client data distributions and a personalized model formed from one local model and two overlapping coalition models" width="1812" height="576" loading="lazy" decoding="async">
+              </a>
+              <div class="project-body">
+                <p class="project-meta">IEEE TMC 2026</p>
+                <h4>Stable Overlapping Coalitions</h4>
+                <p>Forms individually stable, overlapping coalitions so clients can personalize their models by combining local and coalition models.</p>
+                <div class="resource-links">
+                  <a href="https://doi.org/10.1109/TMC.2026.3668791" aria-label="TMC 2026 paper: Toward Personalized Federated Learning via Overlapping Coalition Formation Game">TMC 2026</a>
+                </div>
+              </div>
+            </article>
           </div>
         </section>
         <section class="research-theme" id="fl-system-optimization" aria-labelledby="fl-systems-title">
@@ -388,6 +415,32 @@
                 <p>Examines how client incentives, network resource management, and model personalization address heterogeneity in 6G federated learning.</p>
                 <div class="resource-links">
                   <a href="https://doi.org/10.1109/MNET.006.2200437" aria-label="IEEE Network 2023 paper: Optimization Design for Federated Learning in Heterogeneous 6G Networks">IEEE Network 2023</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" id="fednp">
+              <a class="project-image" href="assets/fednp.png" data-image data-title="FednP Framework — Figure 2" aria-label="Enlarge Figure 2 from the FednP paper">
+                <img src="assets/thumbnails/fednp-800.webp" srcset="assets/thumbnails/fednp-400.webp 400w, assets/thumbnails/fednp-800.webp 800w, assets/thumbnails/fednp-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="FednP partitions the client set, aggregates predictions from subset models, and retrains only subsets containing the client to unlearn" width="1758" height="1325" loading="lazy" decoding="async">
+              </a>
+              <div class="project-body">
+                <p class="project-meta">IEEE TMC 2025</p>
+                <h4>FednP</h4>
+                <p>Trains models across multiple client partitions so unlearning retrains only affected subsets while aggregated predictions improve accuracy.</p>
+                <div class="resource-links">
+                  <a href="https://doi.org/10.1109/TMC.2025.3586441" aria-label="TMC 2025 paper: FednP: Federated Unlearning With Multiple Client Set Partitions">TMC 2025</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" id="prifairfed">
+              <a class="project-image" href="assets/prifairfed.png" data-image data-title="PriFairFed — Figure 1" aria-label="Enlarge Figure 1 from the PriFairFed paper">
+                <img src="assets/thumbnails/prifairfed-800.webp" srcset="assets/thumbnails/prifairfed-400.webp 400w, assets/thumbnails/prifairfed-800.webp 800w, assets/thumbnails/prifairfed-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="PriFairFed workflow for privacy-budget allocation, client-side perturbation and training, and server aggregation" width="1559" height="974" loading="lazy" decoding="async">
+              </a>
+              <div class="project-body">
+                <p class="project-meta">IEEE TMC 2025</p>
+                <h4>PriFairFed</h4>
+                <p>Uses federated analytics to optimize client-specific noise levels, improving client-level fairness while preserving local differential privacy.</p>
+                <div class="resource-links">
+                  <a href="https://doi.org/10.1109/TMC.2024.3516813" aria-label="TMC 2025 paper: PriFairFed: A Local Differentially Private Federated Learning Algorithm for Client-Level Fairness">TMC 2025</a>
                 </div>
               </div>
             </article>
@@ -445,11 +498,11 @@
         </li>
         <li class="publication" id="icdcs-2023">
           <div class="venue"><strong>ICDCS</strong><span>2023</span></div>
-          <div><h3><a href="https://arxiv.org/abs/2304.07981">Incentive Mechanism Design for Unbiased Federated Learning with Randomized Client Participation</a></h3><p class="authors"><strong>B. Luo</strong>, Y. Feng, S. Wang, J. Huang, L. Tassiulas</p></div>
+          <div><h3><a href="https://arxiv.org/abs/2304.07981">Incentive Mechanism Design for Unbiased Federated Learning with Randomized Client Participation</a></h3><p class="authors"><strong>B. Luo</strong>, Y. Feng, S. Wang, J. Huang*, L. Tassiulas</p></div>
         </li>
         <li class="publication" id="network-2023">
           <div class="venue"><strong>Network</strong><span>2023</span></div>
-          <div><h3><a href="https://doi.org/10.1109/MNET.006.2200437">Optimization Design for Federated Learning in Heterogeneous 6G Networks</a></h3><p class="authors"><strong>B. Luo</strong>, P. Han, P. Sun, X. Ouyang, N. Ding, J. Huang</p></div>
+          <div><h3><a href="https://doi.org/10.1109/MNET.006.2200437">Optimization Design for Federated Learning in Heterogeneous 6G Networks</a></h3><p class="authors"><strong>B. Luo</strong>, P. Han, P. Sun, X. Ouyang, N. Ding, J. Huang*</p></div>
         </li>
         <li class="publication" id="infocom-2022">
           <div class="venue"><strong>INFOCOM</strong><span>2022</span><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=10257931897281271300" aria-label="347 citations on Google Scholar for INFOCOM 2022">347 citations</a></div>
@@ -457,7 +510,7 @@
         </li>
         <li class="publication" id="infocom-2021">
           <div class="venue"><strong>INFOCOM</strong><span>2021</span><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=14323626604230759948" aria-label="311 citations on Google Scholar for INFOCOM 2021">311 citations</a></div>
-          <div><h3><a href="https://arxiv.org/abs/2012.08336">Cost-Effective Federated Learning Design</a></h3><p class="authors"><strong>B. Luo</strong>, X. Li, S. Wang, J. Huang, L. Tassiulas</p></div>
+          <div><h3><a href="https://arxiv.org/abs/2012.08336">Cost-Effective Federated Learning Design</a></h3><p class="authors"><strong>B. Luo</strong>, X. Li, S. Wang, J. Huang*, L. Tassiulas</p></div>
         </li>
         <li class="publication" id="jsac-2021">
           <div class="venue"><strong>JSAC</strong><span>2021</span><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=17198057883378136606" aria-label="149 citations on Google Scholar for JSAC 2021">149 citations</a></div>
