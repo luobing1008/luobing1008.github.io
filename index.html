@@ -7,7 +7,7 @@
   <link rel="canonical" href="https://luobing1008.github.io/">
   <meta name="theme-color" content="#ffffff">
   <title>Bing Luo — Duke Kunshan University</title>
-  <link rel="stylesheet" href="styles.css?v=20261212-3">
+  <link rel="stylesheet" href="styles.css?v=20261212-8">
   <script src="script.js?v=20261212-3" defer></script>
 </head>
 <body>
@@ -26,6 +26,7 @@
         <p class="email"><a href="mailto:bl291@duke.edu">bl291 [at] duke.edu</a></p>
       </div>
       <div class="profile-links" aria-label="Profile and contact links">
+        <a href="https://faculty.dukekunshan.edu.cn/faculty-profiles/bing-luo/">DKU Faculty Profile</a>
         <a href="https://scholars.duke.edu/person/bing.luo">Duke Scholars</a>
         <a href="https://scholar.google.com/citations?user=we9w2qAAAAAJ&amp;hl=en">Google Scholar</a>
         <a href="https://www.linkedin.com/in/bing-luo-a62b7956/">LinkedIn</a>
@@ -158,6 +159,7 @@
             <h4>EdgeFlowerTune</h4>
             <p>Federated LLM fine-tuning on edge devices with MobileFineTuner and Flower, developed with the University of Cambridge and Flower Labs.</p>
             <div class="resource-links">
+              <a href="https://arxiv.org/abs/2605.08636">Paper <svg class="link-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></a>
               <a href="https://github.com/Edge-Intelligence-Lab/EdgeFlowerTune">Code <svg class="link-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></a>
             </div>
           </div>
@@ -189,6 +191,7 @@
             <p>Split federated LLM fine-tuning designed for the communication and compute constraints of edge devices.</p>
             <div class="resource-links">
               <a href="https://arxiv.org/pdf/2609.01457">Paper <svg class="link-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></a>
+              <a href="https://github.com/Edge-Intelligence-Lab/Just-Talk-Once">Code <svg class="link-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></a>
             </div>
           </div>
         </article>
@@ -283,8 +286,8 @@
         </article>
 
         <article class="project-card" id="fedkit">
-          <a class="project-image" href="images/FedKit.jpg" data-image data-title="FedKit — Cross-platform federated learning" aria-label="Enlarge the FedKit Android and iOS system overview">
-            <img src="assets/thumbnails/fedkit-800.webp" srcset="assets/thumbnails/fedkit-400.webp 400w, assets/thumbnails/fedkit-800.webp 800w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="FedKit federated learning system running across Android and iOS devices" width="800" height="332" loading="lazy" decoding="async">
+          <a class="project-image" href="assets/fedkit-figure-3.jpg" data-image data-title="FedKit — Campus experiment setup (Figure 3)" aria-label="Enlarge FedKit Figure 3 from the paper">
+            <img src="assets/thumbnails/fedkit-figure-3-800.webp" srcset="assets/thumbnails/fedkit-figure-3-400.webp 400w, assets/thumbnails/fedkit-figure-3-800.webp 800w, assets/thumbnails/fedkit-figure-3-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="FedKit campus experiment with Android and iOS phones, smartwatches, and a laptop displaying training loss and logs" width="2840" height="1148" loading="lazy" decoding="async">
           </a>
           <div class="project-body">
             <p class="project-meta">IEEE INFOCOM 2024 <span>· Demo</span></p>
@@ -360,7 +363,7 @@
               </a>
               <div class="project-body">
                 <h3>Stable Overlapping Coalitions</h3>
-                <p>Uses cooperative game theory to form coalitions where a client can gain by joining another only if a member there is worse off.</p>
+                <p>Models rational clients joining multiple coalitions as a coalition formation game and finds stable structures where no client would deviate.</p>
                 <div class="resource-links">
                   <a href="https://doi.org/10.1109/TMC.2026.3668791" aria-label="TMC 2026 paper: Toward Personalized Federated Learning via Overlapping Coalition Formation Game">TMC 2026</a>
                 </div>
@@ -371,29 +374,37 @@
         <details class="disclosure research-disclosure" id="fl-system-optimization" aria-labelledby="fl-systems-title">
           <summary id="fl-systems-title">Federated Learning Optimization</summary>
           <div class="project-grid featured-grid">
-            <article class="project-card" id="adaptive-client-sampling">
-              <a class="project-image" href="images/FL_sampling1.jpg" data-image data-title="Adaptive Client Sampling — Device and data heterogeneity" aria-label="Enlarge the adaptive client sampling overview">
-                <img src="assets/thumbnails/fl_sampling1-800.webp?v=20261212-2" srcset="assets/thumbnails/fl_sampling1-400.webp?v=20261212-2 400w, assets/thumbnails/fl_sampling1-800.webp?v=20261212-2 800w, assets/thumbnails/fl_sampling1-1200.webp?v=20261212-2 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Adaptive client sampling probabilities accounting for heterogeneous training times and local data distributions" width="2074" height="1214" loading="lazy" decoding="async">
-              </a>
-              <div class="project-body">
-                <h3>Adaptive Client Sampling</h3>
-                <p>Adapts client sampling to system (compute and communication) and statistical (data quantity and quality) heterogeneity to minimize wall-clock training time.</p>
-                <div class="resource-links">
-                  <a href="https://arxiv.org/abs/2112.11256" aria-label="INFOCOM 2022 paper: Tackling System and Statistical Heterogeneity for Federated Learning with Adaptive Client Sampling">INFOCOM 2022</a>
-                  <a href="https://ieeexplore.ieee.org/document/10443546" aria-label="TMC 2024 paper: Adaptive Heterogeneous Client Sampling for Federated Learning over Wireless Networks">TMC 2024</a>
-                </div>
-              </div>
-            </article>
             <article class="project-card" id="cost-effective-fl">
               <a class="project-image" href="images/FL_sampling2.jpg" data-image data-title="Cost-Effective Federated Learning — Training time and energy" aria-label="Enlarge the federated learning time and energy cost overview">
                 <img src="assets/thumbnails/fl_sampling2-800.webp" srcset="assets/thumbnails/fl_sampling2-400.webp 400w, assets/thumbnails/fl_sampling2-800.webp 800w, assets/thumbnails/fl_sampling2-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Training-round communication and local computation costs across heterogeneous federated learning clients" width="2550" height="1630" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
+                <div class="project-credit">
+                  <span>First author</span>
+                  <a class="citation-count" href="https://scholar.google.com/citations?user=we9w2qAAAAAJ&amp;hl=en" aria-label="460 total citations on Google Scholar for INFOCOM 2021 and JSAC 2021">460 total citations</a>
+                </div>
                 <h3>Cost-Effective Federated Learning</h3>
                 <p>Jointly optimizes client participation and local training steps to balance training time and energy consumption.</p>
                 <div class="resource-links">
                   <a href="https://arxiv.org/abs/2012.08336" aria-label="INFOCOM 2021 paper: Cost-Effective Federated Learning Design">INFOCOM 2021</a>
                   <a href="https://arxiv.org/abs/2109.05411" aria-label="JSAC 2021 paper: Cost-Effective Federated Learning in Mobile Edge Networks">JSAC 2021</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" id="adaptive-client-sampling">
+              <a class="project-image" href="images/FL_sampling1.jpg" data-image data-title="Adaptive Client Sampling — Device and data heterogeneity" aria-label="Enlarge the adaptive client sampling overview">
+                <img src="assets/thumbnails/fl_sampling1-800.webp?v=20261212-2" srcset="assets/thumbnails/fl_sampling1-400.webp?v=20261212-2 400w, assets/thumbnails/fl_sampling1-800.webp?v=20261212-2 800w, assets/thumbnails/fl_sampling1-1200.webp?v=20261212-2 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Adaptive client sampling probabilities accounting for heterogeneous training times and local data distributions" width="2074" height="1214" loading="lazy" decoding="async">
+              </a>
+              <div class="project-body">
+                <div class="project-credit">
+                  <span>First author</span>
+                  <a class="citation-count" href="https://scholar.google.com/citations?user=we9w2qAAAAAJ&amp;hl=en" aria-label="395 total citations on Google Scholar for INFOCOM 2022 and TMC 2024">395 total citations</a>
+                </div>
+                <h3>Adaptive Client Sampling</h3>
+                <p>Adapts client sampling to system (compute and communication) and statistical (data quantity and quality) heterogeneity to minimize wall-clock training time.</p>
+                <div class="resource-links">
+                  <a href="https://arxiv.org/abs/2112.11256" aria-label="INFOCOM 2022 paper: Tackling System and Statistical Heterogeneity for Federated Learning with Adaptive Client Sampling">INFOCOM 2022</a>
+                  <a href="https://ieeexplore.ieee.org/document/10443546" aria-label="TMC 2024 paper: Adaptive Heterogeneous Client Sampling for Federated Learning over Wireless Networks">TMC 2024</a>
                 </div>
               </div>
             </article>
@@ -744,7 +755,13 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner"><div><a class="wordmark" href="#about">Bing Luo<span class="wordmark-dot">.</span></a><p>Duke Kunshan University <span aria-hidden="true">·</span> Edge Intelligence Lab</p></div><div class="footer-links"><a href="mailto:bl291@duke.edu">Email</a></div></div>
+    <div class="container footer-inner">
+      <div>
+        <a class="wordmark" href="#about">Bing Luo<span class="wordmark-dot">.</span></a>
+        <p>Duke Kunshan University <span aria-hidden="true">·</span> Edge Intelligence Lab</p>
+      </div>
+      <p class="footer-credit">Built by Codex from my prompts.</p>
+    </div>
   </footer>
 
   <dialog class="image-dialog" id="image-dialog" aria-labelledby="image-title">
