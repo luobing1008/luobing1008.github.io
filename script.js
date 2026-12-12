@@ -91,8 +91,10 @@
     } catch {
       return;
     }
-    if (!target || target === moreResearch || !moreResearch.contains(target)) return;
-    moreResearch.open = true;
+    if (!target || !moreResearch.contains(target)) return;
+    const disclosure = target.closest(".research-disclosure");
+    if (!disclosure) return;
+    disclosure.open = true;
     target.scrollIntoView({ block: "start" });
     updateNavigation();
   }
@@ -110,7 +112,7 @@
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
         event.preventDefault();
         imageTitle.textContent = link.dataset.title || "Event image";
-        image.alt = link.querySelector("img")?.alt || imageTitle.textContent;
+        image.alt = link.dataset.imageAlt || link.querySelector("img")?.alt || imageTitle.textContent;
         image.src = link.href;
         imageFallback.href = link.href;
         imageDialog.showModal();

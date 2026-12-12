@@ -7,8 +7,8 @@
   <link rel="canonical" href="https://luobing1008.github.io/">
   <meta name="theme-color" content="#ffffff">
   <title>Bing Luo — Duke Kunshan University</title>
-  <link rel="stylesheet" href="styles.css?v=20261212-1">
-  <script src="script.js?v=20261212-1" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261212-3">
+  <script src="script.js?v=20261212-3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -205,7 +205,7 @@
           <div class="project-body">
             <p class="project-meta">NeurIPS 2026</p>
             <h4>Agent Memory at Scale</h4>
-            <p>Measures answer accuracy and memory lookups as histories grow, with questions and evidence held fixed.</p>
+            <p>Adds unrelated chats without changing the evidence, then tests whether agents still answer correctly within a memory lookup limit.</p>
             <div class="resource-links">
               <a href="https://arxiv.org/abs/2605.07313">Paper <svg class="link-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></a>
               <a href="https://github.com/AndyLu666/memory-at-scale">Code &amp; data <svg class="link-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></a>
@@ -299,18 +299,16 @@
         </article>
       </div>
       </section>
-      <details class="disclosure more-research" id="more-research">
-        <summary>More work on Federated Learning Optimization and Economic Incentive Design</summary>
-        <section class="research-theme" id="fl-mechanism-design" aria-labelledby="fl-mechanism-title">
-          <h3 id="fl-mechanism-title">Incentive Mechanism Design for Federated Learning</h3>
+      <div class="more-research" id="more-research">
+        <details class="disclosure research-disclosure" id="fl-mechanism-design" aria-labelledby="fl-mechanism-title">
+          <summary id="fl-mechanism-title">Federated Learning Mechanism Design</summary>
           <div class="project-grid featured-grid">
             <article class="project-card" id="federated-unlearning">
               <a class="project-image" href="assets/fl-unlearning.png" data-image data-title="Federated Unlearning — Strategic incentives" aria-label="Enlarge the federated unlearning overview">
                 <img src="assets/thumbnails/fl-unlearning-800.webp" srcset="assets/thumbnails/fl-unlearning-400.webp 400w, assets/thumbnails/fl-unlearning-800.webp 800w, assets/thumbnails/fl-unlearning-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Federated unlearning workflow showing client removal, retraining, and an unlearning mechanism" width="1441" height="864" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <p class="project-meta">ACM MobiHoc 2025</p>
-                <h4>Incentives for Federated Unlearning</h4>
+                <h3>Incentives for Federated Unlearning</h3>
                 <p>Designs incentives to retain crucial clients, mitigating the impact of federated unlearning on model stability and participant performance.</p>
                 <div class="resource-links">
                   <a href="https://arxiv.org/abs/2410.15045" aria-label="MobiHoc 2025 paper: Beyond Right to be Forgotten: Managing Heterogeneity Side Effects Through Strategic Incentives">MobiHoc 2025</a>
@@ -322,8 +320,7 @@
                 <img src="assets/thumbnails/fl-incentive-800.webp" srcset="assets/thumbnails/fl-incentive-400.webp 400w, assets/thumbnails/fl-incentive-800.webp 800w, assets/thumbnails/fl-incentive-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Federated learning server offering payments to heterogeneous clients with different participation probabilities" width="2441" height="1415" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <p class="project-meta">IEEE ICDCS 2023 · IEEE TMC 2024</p>
-                <h4>Incentives for Partial Participation</h4>
+                <h3>Incentives for Partial Participation</h3>
                 <p>Customized pricing supports unbiased learning with randomized participation; truthful mechanisms optimize client sampling under budget constraints.</p>
                 <div class="resource-links">
                   <a href="https://arxiv.org/abs/2304.07981" aria-label="ICDCS 2023 paper: Incentive Mechanism Design for Unbiased Federated Learning with Randomized Client Participation">ICDCS 2023</a>
@@ -332,12 +329,11 @@
               </div>
             </article>
             <article class="project-card" id="fl-network-effects">
-              <a class="project-image" href="assets/fl-network-effects.png" data-image data-title="Non-Monotonic Network Effects — Participation feedback (Figure 1)" aria-label="Enlarge the network effects diagram">
-                <img src="assets/thumbnails/fl-network-effects-800.webp" srcset="assets/thumbnails/fl-network-effects-400.webp 400w, assets/thumbnails/fl-network-effects-800.webp 800w, assets/thumbnails/fl-network-effects-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Positive and negative feedback between client participation, model quality, and participant utility in federated learning" width="1226" height="466" loading="lazy" decoding="async">
+              <a class="project-image" href="assets/fl-network-effects.png" data-image data-title="Non-Monotonic Network Effects — Participation feedback (Figure 1)" data-image-alt="Positive and negative feedback between client participation, model quality, and participant utility in federated learning" aria-label="Enlarge the positive and negative network effects diagrams">
+                <img src="assets/thumbnails/fl-network-effects-detail-613.webp" srcset="assets/thumbnails/fl-network-effects-detail-400.webp 400w, assets/thumbnails/fl-network-effects-detail-613.webp 613w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Negative network effects feedback loop linking more participants, lower model quality, and lower participant utility" width="613" height="466" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <p class="project-meta">ACM MobiHoc 2024 · IEEE TMC 2026</p>
-                <h4>Incentives for Network Effects</h4>
+                <h3>Incentives for Network Effects</h3>
                 <p>Shows how adding clients can improve or degrade model performance and uses model sharing and sales to design incentives that improve social welfare.</p>
                 <div class="resource-links">
                   <a href="https://arxiv.org/abs/2408.13223" aria-label="MobiHoc 2024 paper: Social Welfare Maximization for Federated Learning with Network Effects">MobiHoc 2024</a>
@@ -347,11 +343,10 @@
             </article>
             <article class="project-card" id="time-varying-client-availability">
               <a class="project-image" href="assets/fl-client-availability.png" data-image data-title="Time-Varying Client Availability — Figure 1, author manuscript" aria-label="Enlarge Figure 1 from the time-varying client availability manuscript">
-                <img src="assets/thumbnails/fl-client-availability-800.webp" srcset="assets/thumbnails/fl-client-availability-400.webp 400w, assets/thumbnails/fl-client-availability-800.webp 800w, assets/thumbnails/fl-client-availability-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Stacked bars showing how the proportions of available live-streaming clients vary by language and hour" width="1840" height="1085" loading="lazy" decoding="async">
+                <img src="assets/thumbnails/fl-client-availability-800.webp?v=20261212-2" srcset="assets/thumbnails/fl-client-availability-400.webp?v=20261212-2 400w, assets/thumbnails/fl-client-availability-800.webp?v=20261212-2 800w, assets/thumbnails/fl-client-availability-1200.webp?v=20261212-2 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Stacked bars showing how the proportions of available live-streaming clients vary by language and hour" width="1749" height="1033" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <p class="project-meta">IEEE ICDCS 2024 · IEEE TMC 2026</p>
-                <h4>Incentives for Time-Varying Client Availability</h4>
+                <h3>Incentives for Time-Varying Client Availability</h3>
                 <p>Uses pricing incentives to adjust when clients are available so participation better represents the population and reduces training bias.</p>
                 <div class="resource-links">
                   <a href="https://doi.org/10.1109/ICDCS60910.2024.00088" aria-label="ICDCS 2024 paper: Tackling System-Induced Bias in Federated Learning: A Pricing-Based Incentive Mechanism">ICDCS 2024</a>
@@ -360,31 +355,29 @@
               </div>
             </article>
             <article class="project-card" id="fl-coalition-stability">
-              <a class="project-image" href="assets/fl-coalition-stability.png" data-image data-title="Stable Overlapping Coalitions — Figure 1" aria-label="Enlarge Figure 1 from the overlapping coalition paper">
-                <img src="assets/thumbnails/fl-coalition-stability-800.webp" srcset="assets/thumbnails/fl-coalition-stability-400.webp 400w, assets/thumbnails/fl-coalition-stability-800.webp 800w, assets/thumbnails/fl-coalition-stability-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Client data distributions and a personalized model formed from one local model and two overlapping coalition models" width="1812" height="576" loading="lazy" decoding="async">
+              <a class="project-image" href="assets/fl-coalition-stability.png" data-image data-title="Stable Overlapping Coalitions — Figure 1" data-image-alt="Client data distributions and a personalized model formed from one local model and two overlapping coalition models" aria-label="Enlarge both panels of Figure 1 from the overlapping coalition paper">
+                <img src="assets/thumbnails/fl-coalition-stability-detail-800.webp" srcset="assets/thumbnails/fl-coalition-stability-detail-400.webp 400w, assets/thumbnails/fl-coalition-stability-detail-800.webp 800w, assets/thumbnails/fl-coalition-stability-detail-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Panel (b), showing how a client personalizes its model using models from two overlapping coalitions" width="960" height="554" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <p class="project-meta">IEEE TMC 2026</p>
-                <h4>Stable Overlapping Coalitions</h4>
-                <p>Forms individually stable, overlapping coalitions so clients can personalize their models by combining local and coalition models.</p>
+                <h3>Stable Overlapping Coalitions</h3>
+                <p>Uses cooperative game theory to form coalitions where a client can gain by joining another only if a member there is worse off.</p>
                 <div class="resource-links">
                   <a href="https://doi.org/10.1109/TMC.2026.3668791" aria-label="TMC 2026 paper: Toward Personalized Federated Learning via Overlapping Coalition Formation Game">TMC 2026</a>
                 </div>
               </div>
             </article>
           </div>
-        </section>
-        <section class="research-theme" id="fl-system-optimization" aria-labelledby="fl-systems-title">
-          <h3 id="fl-systems-title">System Optimization for Federated Learning in Mobile Edge Networks</h3>
+        </details>
+        <details class="disclosure research-disclosure" id="fl-system-optimization" aria-labelledby="fl-systems-title">
+          <summary id="fl-systems-title">Federated Learning Optimization</summary>
           <div class="project-grid featured-grid">
             <article class="project-card" id="adaptive-client-sampling">
               <a class="project-image" href="images/FL_sampling1.jpg" data-image data-title="Adaptive Client Sampling — Device and data heterogeneity" aria-label="Enlarge the adaptive client sampling overview">
-                <img src="assets/thumbnails/fl_sampling1-800.webp" srcset="assets/thumbnails/fl_sampling1-400.webp 400w, assets/thumbnails/fl_sampling1-800.webp 800w, assets/thumbnails/fl_sampling1-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Adaptive client sampling probabilities accounting for heterogeneous training times and local data distributions" width="2198" height="1298" loading="lazy" decoding="async">
+                <img src="assets/thumbnails/fl_sampling1-800.webp?v=20261212-2" srcset="assets/thumbnails/fl_sampling1-400.webp?v=20261212-2 400w, assets/thumbnails/fl_sampling1-800.webp?v=20261212-2 800w, assets/thumbnails/fl_sampling1-1200.webp?v=20261212-2 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Adaptive client sampling probabilities accounting for heterogeneous training times and local data distributions" width="2074" height="1214" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <p class="project-meta">IEEE INFOCOM 2022 · IEEE TMC 2024</p>
-                <h4>Adaptive Client Sampling</h4>
-                <p>Reduces training time through adaptive client sampling and bandwidth allocation, validated on a 40-device Raspberry Pi testbed.</p>
+                <h3>Adaptive Client Sampling</h3>
+                <p>Adapts client sampling to system (compute and communication) and statistical (data quantity and quality) heterogeneity to minimize wall-clock training time.</p>
                 <div class="resource-links">
                   <a href="https://arxiv.org/abs/2112.11256" aria-label="INFOCOM 2022 paper: Tackling System and Statistical Heterogeneity for Federated Learning with Adaptive Client Sampling">INFOCOM 2022</a>
                   <a href="https://ieeexplore.ieee.org/document/10443546" aria-label="TMC 2024 paper: Adaptive Heterogeneous Client Sampling for Federated Learning over Wireless Networks">TMC 2024</a>
@@ -396,8 +389,7 @@
                 <img src="assets/thumbnails/fl_sampling2-800.webp" srcset="assets/thumbnails/fl_sampling2-400.webp 400w, assets/thumbnails/fl_sampling2-800.webp 800w, assets/thumbnails/fl_sampling2-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Training-round communication and local computation costs across heterogeneous federated learning clients" width="2550" height="1630" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <p class="project-meta">IEEE INFOCOM 2021 · IEEE JSAC 2021</p>
-                <h4>Cost-Effective Federated Learning</h4>
+                <h3>Cost-Effective Federated Learning</h3>
                 <p>Jointly optimizes client participation and local training steps to balance training time and energy consumption.</p>
                 <div class="resource-links">
                   <a href="https://arxiv.org/abs/2012.08336" aria-label="INFOCOM 2021 paper: Cost-Effective Federated Learning Design">INFOCOM 2021</a>
@@ -410,8 +402,7 @@
                 <img src="assets/thumbnails/fl-6g-networks-800.webp" srcset="assets/thumbnails/fl-6g-networks-400.webp 400w, assets/thumbnails/fl-6g-networks-800.webp 800w, assets/thumbnails/fl-6g-networks-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Federated learning in heterogeneous 6G networks, with local updates from drones, IoT devices, vehicles, and phones aggregated by a server" width="1608" height="1096" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <p class="project-meta">IEEE Network 2023</p>
-                <h4>Federated Learning in 6G Networks</h4>
+                <h3>Federated Learning in 6G Networks</h3>
                 <p>Examines how client incentives, network resource management, and model personalization address heterogeneity in 6G federated learning.</p>
                 <div class="resource-links">
                   <a href="https://doi.org/10.1109/MNET.006.2200437" aria-label="IEEE Network 2023 paper: Optimization Design for Federated Learning in Heterogeneous 6G Networks">IEEE Network 2023</a>
@@ -423,8 +414,7 @@
                 <img src="assets/thumbnails/fednp-800.webp" srcset="assets/thumbnails/fednp-400.webp 400w, assets/thumbnails/fednp-800.webp 800w, assets/thumbnails/fednp-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="FednP partitions the client set, aggregates predictions from subset models, and retrains only subsets containing the client to unlearn" width="1758" height="1325" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <p class="project-meta">IEEE TMC 2025</p>
-                <h4>FednP</h4>
+                <h3>Federated Unlearning Optimization</h3>
                 <p>Trains models across multiple client partitions so unlearning retrains only affected subsets while aggregated predictions improve accuracy.</p>
                 <div class="resource-links">
                   <a href="https://doi.org/10.1109/TMC.2025.3586441" aria-label="TMC 2025 paper: FednP: Federated Unlearning With Multiple Client Set Partitions">TMC 2025</a>
@@ -436,8 +426,7 @@
                 <img src="assets/thumbnails/prifairfed-800.webp" srcset="assets/thumbnails/prifairfed-400.webp 400w, assets/thumbnails/prifairfed-800.webp 800w, assets/thumbnails/prifairfed-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="PriFairFed workflow for privacy-budget allocation, client-side perturbation and training, and server aggregation" width="1559" height="974" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <p class="project-meta">IEEE TMC 2025</p>
-                <h4>PriFairFed</h4>
+                <h3>Client-Level Fairness in Federated Learning</h3>
                 <p>Uses federated analytics to optimize client-specific noise levels, improving client-level fairness while preserving local differential privacy.</p>
                 <div class="resource-links">
                   <a href="https://doi.org/10.1109/TMC.2024.3516813" aria-label="TMC 2025 paper: PriFairFed: A Local Differentially Private Federated Learning Algorithm for Client-Level Fairness">TMC 2025</a>
@@ -445,8 +434,8 @@
               </div>
             </article>
           </div>
-        </section>
-      </details>
+        </details>
+      </div>
     </section>
 
     <section class="section" id="publications" aria-labelledby="publications-title">

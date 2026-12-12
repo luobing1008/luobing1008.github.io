@@ -69,11 +69,8 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .text-link { font-size: .875rem; color: var(--blue); }
 .section-action { flex-shrink: 0; }
 .project-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px 20px; }
-.research-theme { margin-top: 24px; }
-.research-theme > h3 { font-size: 1.125rem; font-weight: 600; line-height: 1.4; margin-bottom: 12px; }
 .more-research { margin-top: 16px; }
-.more-research[open] { padding-bottom: 16px; }
-.more-research > .research-theme:first-of-type { margin-top: 4px; }
+.research-disclosure > .featured-grid { padding-bottom: 14px; }
 .project-card { background: var(--paper); border: 1px solid var(--line); border-radius: 4px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
 .project-image { aspect-ratio: 2 / 1; width: 100%; display: flex; align-items: center; justify-content: center; background: var(--soft); padding: 12px; border-bottom: 1px solid var(--line); overflow: hidden; }
 .project-image img { width: 100%; height: 100%; object-fit: contain; }
@@ -102,7 +99,9 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .featured-group + .featured-group { margin-top: 20px; }
 .featured-group-title { color: var(--blue); font-size: 1.0625rem; font-weight: 600; line-height: 1.4; margin-bottom: 10px; }
 .featured-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; }
-.featured-grid .project-image { aspect-ratio: 2.15 / 1; padding: 8px; }
+.featured-group .project-image { aspect-ratio: 1.9 / 1; flex-shrink: 0; padding: 6px; cursor: zoom-in; }
+.featured-group .project-image:not(.project-image-dark) { background: var(--paper); }
+.research-disclosure .project-image { aspect-ratio: 16 / 10; flex-shrink: 0; padding: 6px; background: var(--paper); cursor: zoom-in; }
 .featured-grid .project-image-dark, .featured-grid .project-typographic { padding: 0; }
 .featured-grid .project-placeholder { gap: 5px; padding: 14px; }
 .featured-grid .placeholder-title { font-size: 1.25rem; }
@@ -269,6 +268,8 @@ body.video-open { overflow: hidden; }
   .section-heading { flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
   h2 { font-size: 1.5rem; }
   .project-grid, .featured-grid, .event-grid { grid-template-columns: 1fr; }
+  .featured-group .project-image { aspect-ratio: auto; }
+  .featured-group .project-image img { height: auto; }
   .service-group { grid-template-columns: 1fr; gap: 8px; }
   .project-body { padding: 12px 16px; }
   .news-list li, .publication { grid-template-columns: 78px minmax(0,1fr); gap: 16px; }
