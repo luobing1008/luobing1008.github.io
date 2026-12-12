@@ -99,6 +99,8 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .art-title em { font-weight: 400; color: #71949c; }
 .art-foot { font-size: 9px; color: #6b8690; letter-spacing: .02em; margin-top: 16px; position: relative; z-index: 1; }
 .art-nodes { position: absolute; right: 34px; top: 50%; transform: translateY(-50%); width: 115px; opacity: .55; }
+.featured-group + .featured-group { margin-top: 20px; }
+.featured-group-title { color: var(--blue); font-size: 1.0625rem; font-weight: 600; line-height: 1.4; margin-bottom: 10px; }
 .featured-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; }
 .featured-grid .project-image { aspect-ratio: 2.15 / 1; padding: 8px; }
 .featured-grid .project-image-dark, .featured-grid .project-typographic { padding: 0; }
