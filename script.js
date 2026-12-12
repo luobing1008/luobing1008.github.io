@@ -82,25 +82,23 @@
     new MutationObserver(removeDetectedLinks).observe(cvSection, { childList: true, subtree: true });
   }
 
-  const moreResearch = document.getElementById("more-research");
-  function revealResearchTarget() {
-    if (!moreResearch || !window.location.hash) return;
+  function revealDisclosureTarget() {
+    if (!window.location.hash) return;
     let target;
     try {
       target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
     } catch {
       return;
     }
-    if (!target || !moreResearch.contains(target)) return;
-    const disclosure = target.closest(".research-disclosure");
+    const disclosure = target?.closest(".research-disclosure, .teaching-events");
     if (!disclosure) return;
     disclosure.open = true;
     target.scrollIntoView({ block: "start" });
     updateNavigation();
   }
-  window.addEventListener("hashchange", revealResearchTarget);
-  window.addEventListener("load", revealResearchTarget);
-  revealResearchTarget();
+  window.addEventListener("hashchange", revealDisclosureTarget);
+  window.addEventListener("load", revealDisclosureTarget);
+  revealDisclosureTarget();
 
   const imageDialog = document.getElementById("image-dialog");
   if (imageDialog && typeof imageDialog.showModal === "function") {

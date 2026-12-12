@@ -175,6 +175,8 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .teaching-subsection { margin-top: 20px; }
 .teaching-subsection + .teaching-subsection { margin-top: 24px; }
 .teaching-subsection > h3 { font-size: 1.125rem; font-weight: 600; line-height: 1.4; margin-bottom: 10px; }
+.teaching-events summary h3 { display: inline; color: inherit; font-size: 1.125rem; font-weight: 600; line-height: 1.4; }
+.teaching-events > .event-grid { padding-bottom: 14px; }
 .course-list { list-style: none; margin: 0; padding: 0; }
 .course { padding: 10px 0; border-bottom: 1px solid var(--line); }
 .course:first-child { padding-top: 0; }
@@ -340,7 +342,7 @@ body.video-open { overflow: hidden; }
   .project-grid, .featured-grid, .event-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 15px; }
   .project-body { padding: 15px; }
   .project-body h3, .project-body h4 { font-size: 14pt; }
-  .disclosure { display: none; }
+  .disclosure:not(.teaching-events) { display: none; }
   .honors-list strong { color: var(--ink); }
   a { color: inherit; }
 }
