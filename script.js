@@ -70,6 +70,18 @@
   }
   updateHeaderHeight();
 
+  const cvSection = document.getElementById("cv");
+  if (cvSection) {
+    // WebKit can insert map links around institution names in the CV.
+    const removeDetectedLinks = () => {
+      for (const link of cvSection.querySelectorAll('a[x-apple-data-detectors="true"]')) {
+        link.replaceWith(...link.childNodes);
+      }
+    };
+    removeDetectedLinks();
+    new MutationObserver(removeDetectedLinks).observe(cvSection, { childList: true, subtree: true });
+  }
+
   const moreResearch = document.getElementById("more-research");
   function revealResearchTarget() {
     if (!moreResearch || !window.location.hash) return;
