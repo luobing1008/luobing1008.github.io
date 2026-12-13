@@ -1,5 +1,33 @@
 /* Progressive enhancements; all reading and resource links work without JavaScript. */
 (() => {
+  function showRecentNews() {
+    const recent = document.getElementById("recent-news");
+    const archive = document.getElementById("news-archive");
+    if (!recent || !archive) return;
+
+    // Each entry has month precision, so count the current month and five before it.
+    const today = new Date();
+    const currentMonth = today.getFullYear() * 12 + today.getMonth() + 1;
+    for (const list of archive.querySelectorAll(".news-list")) {
+      for (const item of [...list.children]) {
+        const date = item.querySelector("time")?.dateTime.match(/^(\d{4})-(0[1-9]|1[0-2])$/);
+        if (!date) continue;
+
+        const [, year, month] = date;
+        const monthsAgo = currentMonth - (Number(year) * 12 + Number(month));
+        if (monthsAgo >= 0 && monthsAgo < 6) recent.append(item);
+      }
+
+      list.hidden = list.childElementCount === 0;
+      const heading = document.getElementById(list.getAttribute("aria-labelledby"));
+      if (heading) heading.hidden = list.hidden;
+    }
+
+    recent.hidden = recent.childElementCount === 0;
+    archive.hidden = !archive.querySelector("li");
+  }
+  showRecentNews();
+
   const header = document.querySelector(".site-header");
   const navLinks = [...document.querySelectorAll('nav a[href^="#"]')];
   const sections = navLinks.map(link => document.querySelector(link.hash)).filter(Boolean);
@@ -20,7 +48,7 @@
     const pageHeight = document.documentElement.scrollHeight;
     if (pageHeight > window.innerHeight && window.scrollY + window.innerHeight >= pageHeight - 2) {
       // These nearby targets cannot always scroll to the top of the viewport.
-      active = ["#service", "#cv", "#honors"].includes(requestedSection) ? requestedSection : "#honors";
+      active = requestedSection === "#service" ? "#service" : "#honors";
     }
     for (const link of navLinks) {
       if (link.hash === active) link.setAttribute("aria-current", "location");
@@ -70,16 +98,16 @@
   }
   updateHeaderHeight();
 
-  const cvSection = document.getElementById("cv");
-  if (cvSection) {
-    // WebKit can insert map links around institution names in the CV.
+  const academicBio = document.getElementById("cv");
+  if (academicBio) {
+    // WebKit can insert map links around institution names.
     const removeDetectedLinks = () => {
-      for (const link of cvSection.querySelectorAll('a[x-apple-data-detectors="true"]')) {
+      for (const link of academicBio.querySelectorAll('a[x-apple-data-detectors="true"]')) {
         link.replaceWith(...link.childNodes);
       }
     };
     removeDetectedLinks();
-    new MutationObserver(removeDetectedLinks).observe(cvSection, { childList: true, subtree: true });
+    new MutationObserver(removeDetectedLinks).observe(academicBio, { childList: true, subtree: true });
   }
 
   function revealDisclosureTarget() {
