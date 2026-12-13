@@ -35,8 +35,8 @@
   const header = document.querySelector(".site-header");
   const navLinks = [...document.querySelectorAll('nav a[href^="#"]')];
   const sections = navLinks.map(link => document.querySelector(link.hash)).filter(Boolean);
+  const lastSection = sections[sections.length - 1];
   let scheduled = false;
-  let requestedSection = window.location.hash;
 
   function updateNavigation() {
     const threshold = window.scrollY + header.getBoundingClientRect().height + 70;
@@ -50,9 +50,9 @@
       }
     }
     const pageHeight = document.documentElement.scrollHeight;
-    if (pageHeight > window.innerHeight && window.scrollY + window.innerHeight >= pageHeight - 2) {
-      // These nearby targets cannot always scroll to the top of the viewport.
-      active = requestedSection === "#service" ? "#service" : "#honors";
+    if (lastSection && pageHeight > window.innerHeight && window.scrollY + window.innerHeight >= pageHeight - 2) {
+      // The final section can be too short to reach the top of the viewport.
+      active = "#" + lastSection.id;
     }
     for (const link of navLinks) {
       if (link.hash === active) link.setAttribute("aria-current", "location");
@@ -73,29 +73,7 @@
     }
   }, { passive: true });
   window.addEventListener("resize", updateHeaderHeight);
-  navLinks.forEach(link => {
-    link.addEventListener("click", () => {
-      requestedSection = link.hash;
-      window.requestAnimationFrame(updateNavigation);
-    });
-  });
-  window.addEventListener("hashchange", () => {
-    requestedSection = window.location.hash;
-    updateNavigation();
-  });
-  function resumeScrollTracking() {
-    if (!requestedSection) return;
-    requestedSection = "";
-    updateNavigation();
-  }
-  window.addEventListener("wheel", resumeScrollTracking, { passive: true });
-  window.addEventListener("touchmove", resumeScrollTracking, { passive: true });
-  window.addEventListener("pointerdown", resumeScrollTracking, { passive: true });
-  window.addEventListener("keydown", event => {
-    if (["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End", " "].includes(event.key)) {
-      resumeScrollTracking();
-    }
-  });
+  window.addEventListener("hashchange", updateNavigation);
   window.addEventListener("load", updateHeaderHeight);
   if (typeof ResizeObserver === "function") {
     new ResizeObserver(updateHeaderHeight).observe(header);
