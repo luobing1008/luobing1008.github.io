@@ -8,8 +8,12 @@
     // Each entry has month precision, so count the current month and five before it.
     const today = new Date();
     const currentMonth = today.getFullYear() * 12 + today.getMonth() + 1;
+    let reachedNewsStart = false;
     for (const list of archive.querySelectorAll(".news-list")) {
       for (const item of [...list.children]) {
+        if (reachedNewsStart) break;
+        // The start marker is inclusive. Following entries are earlier in the timeline.
+        reachedNewsStart = item.hasAttribute("data-recent-news-start");
         const date = item.querySelector("time")?.dateTime.match(/^(\d{4})-(0[1-9]|1[0-2])$/);
         if (!date) continue;
 
