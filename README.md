@@ -49,3 +49,7 @@ The first two optimization cards highlight Bing Luo’s first authorship and com
 - **PriFairFed** uses Figure 1 from the [IEEE TMC 2025 paper](https://hu-chuang.github.io/research/TMC24a.pdf#page=6), p. 3998, showing the algorithm workflow. Nanxi Wu is the second author.
 - **FednP** shows Figure 2 from the [IEEE TMC 2025 paper](https://doi.org/10.1109/TMC.2025.3586441), p. 12409, illustrating partition creation, prediction aggregation, and retraining affected subsets. The [Duke publication record](https://scholars.duke.edu/publication/1681736) verifies the title, author order, and DOI. Both publication lists mark Juncheng Jia and Bing Luo as corresponding authors, as confirmed by the owner.
 - The FedCampus project row credits former DKU undergraduates Sichang He and Beilong Tang. The 2024 [FedCampus MobiHoc paper](https://arxiv.org/abs/2409.00327) credits Tang, and the [FedKit INFOCOM paper](https://arxiv.org/abs/2402.10464) credits both He and Tang. Both already appear in the supervised undergraduate alumni list. Boyan Zhang is in the owner-confirmed current FedCampus roster.
+
+## Featured research updates — 13 December 2026
+
+- EdgeFlowerTune links to the [project website](https://edgeflowertune.ai/) and [leaderboard](https://edgeflowertune.ai/#leaderboard).
