@@ -66,6 +66,7 @@ nav a:hover, nav a[aria-current="location"] { color: var(--blue); text-decoratio
 .eyebrow { display: none; }
 h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height: 1.3; }
 .section-intro { max-width: 880px; }
+.research-vision { margin-bottom: 16px; }
 .text-link { font-size: .875rem; color: var(--blue); }
 .section-action { flex-shrink: 0; }
 .project-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px 20px; }
@@ -85,8 +86,7 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .project-credit { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-bottom: 5px; color: var(--blue); font-size: .8125rem; font-weight: 600; }
 .project-credit .citation-count { margin-top: 0; }
 .project-body h3, .project-body h4 { font-size: 1.25rem; font-weight: 600; line-height: 1.3; margin-bottom: 3px; }
-.project-subtitle { font-size: .9375rem; font-weight: 500; margin-bottom: 4px; line-height: 1.4; }
-.project-body > p:not(.project-meta):not(.project-subtitle) { font-size: .9375rem; line-height: 1.45; }
+.project-body > p:not(.project-meta) { font-size: .9375rem; line-height: 1.45; }
 .resource-links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: auto; padding-top: 6px; }
 .resource-links a { font-size: .875rem; font-weight: 500; padding: 3px 0; }
 .resource-links a span { margin-left: 3px; }
@@ -127,6 +127,8 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .news-archive .news-year { font-size: 1rem; margin: 12px 0 4px; }
 .news-archive .news-list { padding-bottom: 12px; }
 .publication-note { color: var(--muted); font-size: .875rem; margin-top: -3px; margin-bottom: 8px; }
+.publication-group + .publication-group { margin-top: 14px; border-top: 1px solid var(--line); }
+.publication-group > .subsection-title { color: var(--blue); line-height: 1.4; margin-bottom: 2px; }
 .student-author { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: #929292; text-underline-offset: 3px; }
 .publication-list { list-style: none; margin: 0; padding: 0; }
 .publication { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 24px; padding: 10px 0; border-bottom: 1px solid var(--line); }
@@ -136,7 +138,7 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .publication-more:hover { background: var(--soft); text-decoration: none; }
 .venue { color: var(--blue); font-size: .875rem; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding-top: 2px; }
 .venue span { color: var(--muted); font-size: .8125rem; }
-.publication h3 { font-size: 1rem; line-height: 1.5; font-weight: 600; margin-bottom: 3px; }
+.publication :is(h3, h4) { font-size: 1rem; line-height: 1.5; font-weight: 600; margin-bottom: 3px; }
 .authors { font-size: .9375rem; line-height: 1.5; }
 .citation-count { display: inline-block; color: var(--blue); background: #edf2f8; border: 1px solid #d8e2f0; border-radius: 3px; font-size: .75rem; font-weight: 600; padding: 2px 5px; margin-top: 3px; white-space: nowrap; }
 .venue .publication-award { display: inline-block; max-width: 100%; color: #b42318; background: #fff4f2; border: 1px solid #efc5bf; border-radius: 3px; font-size: .75rem; font-weight: 600; line-height: 1.35; padding: 2px 5px; margin-top: 3px; }
@@ -321,7 +323,7 @@ body.video-open { overflow: hidden; }
   @page { margin: 15mm; }
   body { font-size: 11pt; background: white; }
   .container { max-width: none; padding: 0; }
-  .preview-bar, .site-header, .skip-link, .video-dialog, .image-dialog, .site-footer, .project-image, .section-action, .publication-footer { display: none !important; }
+  .preview-bar, .site-header, .skip-link, .video-dialog, .image-dialog, .site-footer, .project-image, .more-research, .section-action, .publication-footer { display: none !important; }
   .hero { padding: 0 0 20px; grid-template-columns: 110px minmax(0,1fr); gap: 26px; align-items: center; }
   .hero h1 { font-size: 26pt; }
   .chinese-name { display: inline; margin-left: 10px; }

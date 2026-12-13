@@ -7,7 +7,7 @@
   <link rel="canonical" href="https://luobing1008.github.io/">
   <meta name="theme-color" content="#ffffff">
   <title>Bing Luo — Duke Kunshan University</title>
-  <link rel="stylesheet" href="styles.css?v=20261213-3">
+  <link rel="stylesheet" href="styles.css?v=20261213-4">
   <script src="script.js?v=20261213-4" defer></script>
 </head>
 <body>
@@ -144,6 +144,7 @@
       <div class="section-heading">
         <div><p class="eyebrow">SELECTED WORK</p><h2 id="featured-title">Featured Research</h2></div>
       </div>
+      <p class="section-intro research-vision">Our research spans algorithmic foundations, machine learning systems, and real-world AI deployments, with a focus on efficient, privacy-preserving, and adaptive intelligence.</p>
       <section class="featured-group" aria-labelledby="edge-llm-title">
         <h3 class="featured-group-title" id="edge-llm-title">On-Device &amp; Federated LLM Systems</h3>
         <div class="project-grid featured-grid">
@@ -256,10 +257,9 @@
             <img src="assets/thumbnails/fedcampus-2-launch-800.webp" srcset="assets/thumbnails/fedcampus-2-launch-400.webp 400w, assets/thumbnails/fedcampus-2-launch-800.webp 800w, assets/thumbnails/fedcampus-2-launch-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="FedHealthAgent launch poster showing personal health insights, campus statistics, and an on-device health assistant" width="2048" height="1111" loading="lazy" decoding="async">
           </a>
           <div class="project-body">
-            <p class="project-meta">Deployed at DKU <span>· 2026</span></p>
+            <p class="project-meta">Deployed as FedCampus 2.0 at DKU <span>· 2026</span></p>
             <h4>FedHealthAgent</h4>
-            <p class="project-subtitle">On-Device Health Agents with Federated Self-Improvement</p>
-            <p>An on-device health agent providing personalized and population-level health insights, with federated post-training for privacy-preserving self-improvement.</p>
+            <p>An on-device health agent that combines personal wearable measurements with federated statistics from peers with similar routines. Privacy-preserving federated post-training helps refine the agent’s skills and model using feedback across devices.</p>
             <div class="resource-links">
               <a href="https://dl.acm.org/doi/abs/10.1145/3795866.3844767" title="MobileRLHF · ACM MobiCom 2026 (WiP)">MobileRLHF (MobiCom 2026 WiP) <svg class="link-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></a>
               <a href="https://github.com/Edge-Intelligence-Lab/MobileRLHF">Code <svg class="link-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></a>
@@ -274,8 +274,7 @@
           <div class="project-body">
             <p class="project-meta">ACM MobiHoc 2024 <span>· Demo</span></p>
             <h4>FedCampus</h4>
-            <p class="project-subtitle">Privacy-Preserving Mobile Health Platform</p>
-            <p>A real-world mobile health platform powered by federated learning and analytics, deployed with 100 smartwatches at Duke Kunshan University.</p>
+            <p>A privacy-preserving mobile health platform powered by federated learning and federated analytics. Deployed with 100 smartwatches at Duke Kunshan University, it supports activity tracking and personalized recommendations.</p>
             <div class="resource-links">
               <a href="https://dl.acm.org/doi/abs/10.1145/3641512.3690630">Paper</a>
               <a href="https://github.com/FedCampus">Code</a>
@@ -301,7 +300,8 @@
         </article>
       </div>
       </section>
-      <div class="more-research" id="more-research">
+      <section class="more-research" id="more-research" aria-labelledby="fl-foundations-title">
+        <h3 class="featured-group-title" id="fl-foundations-title">Foundations of Federated Learning</h3>
         <details class="disclosure research-disclosure" id="fl-mechanism-design" aria-labelledby="fl-mechanism-title">
           <summary id="fl-mechanism-title">Federated Learning Mechanism Design</summary>
           <div class="project-grid featured-grid">
@@ -310,7 +310,7 @@
                 <img src="assets/thumbnails/fl-unlearning-800.webp" srcset="assets/thumbnails/fl-unlearning-400.webp 400w, assets/thumbnails/fl-unlearning-800.webp 800w, assets/thumbnails/fl-unlearning-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Federated unlearning workflow showing client removal, retraining, and an unlearning mechanism" width="1441" height="864" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <h3>Incentives for Federated Unlearning</h3>
+                <h4>Incentives for Federated Unlearning</h4>
                 <p>Measures how client data differences affect federated unlearning and designs targeted payments to retain key participants, limiting accuracy losses for remaining clients and stabilizing the global model after removal requests.</p>
                 <div class="resource-links">
                   <a href="https://arxiv.org/abs/2410.15045" aria-label="MobiHoc 2025 paper: Beyond Right to be Forgotten: Managing Heterogeneity Side Effects Through Strategic Incentives">MobiHoc 2025</a>
@@ -322,7 +322,7 @@
                 <img src="assets/thumbnails/fl-incentive-800.webp" srcset="assets/thumbnails/fl-incentive-400.webp 400w, assets/thumbnails/fl-incentive-800.webp 800w, assets/thumbnails/fl-incentive-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Federated learning server offering payments to heterogeneous clients with different participation probabilities" width="2441" height="1415" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <h3>Incentives for Partial Participation</h3>
+                <h4>Incentives for Partial Participation</h4>
                 <p>Develops tailored pricing for unbiased learning with randomized participation, along with budget-constrained client sampling mechanisms that encourage heterogeneous clients to report their private participation costs truthfully.</p>
                 <div class="resource-links">
                   <a href="https://arxiv.org/abs/2304.07981" aria-label="ICDCS 2023 paper: Incentive Mechanism Design for Unbiased Federated Learning with Randomized Client Participation">ICDCS 2023</a>
@@ -335,7 +335,7 @@
                 <img src="assets/thumbnails/fl-network-effects-detail-613.webp" srcset="assets/thumbnails/fl-network-effects-detail-400.webp 400w, assets/thumbnails/fl-network-effects-detail-613.webp 613w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Negative network effects feedback loop linking more participants, lower model quality, and lower participant utility" width="613" height="466" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <h3>Incentives for Network Effects</h3>
+                <h4>Incentives for Network Effects</h4>
                 <p>Shows how adding clients can improve or degrade model quality and designs model sharing and pricing mechanisms to improve social welfare across applications with different network effects.</p>
                 <div class="resource-links">
                   <a href="https://arxiv.org/abs/2408.13223" aria-label="MobiHoc 2024 paper: Social Welfare Maximization for Federated Learning with Network Effects">MobiHoc 2024</a>
@@ -348,7 +348,7 @@
                 <img src="assets/thumbnails/fl-client-availability-800.webp?v=20261212-2" srcset="assets/thumbnails/fl-client-availability-400.webp?v=20261212-2 400w, assets/thumbnails/fl-client-availability-800.webp?v=20261212-2 800w, assets/thumbnails/fl-client-availability-1200.webp?v=20261212-2 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Stacked bars showing how the proportions of available live-streaming clients vary by language and hour" width="1749" height="1033" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <h3>Incentives for Time-Varying Client Availability</h3>
+                <h4>Incentives for Time-Varying Client Availability</h4>
                 <p>Designs pricing incentives that encourage clients to adjust when they are available for federated training, making participants more representative of the population and reducing training bias caused by availability patterns.</p>
                 <div class="resource-links">
                   <a href="https://doi.org/10.1109/ICDCS60910.2024.00088" aria-label="ICDCS 2024 paper: Tackling System-Induced Bias in Federated Learning: A Pricing-Based Incentive Mechanism">ICDCS 2024</a>
@@ -361,7 +361,7 @@
                 <img src="assets/thumbnails/fl-coalition-stability-detail-800.webp" srcset="assets/thumbnails/fl-coalition-stability-detail-400.webp 400w, assets/thumbnails/fl-coalition-stability-detail-800.webp 800w, assets/thumbnails/fl-coalition-stability-detail-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Panel (b), showing how a client personalizes its model using models from two overlapping coalitions" width="960" height="554" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <h3>Stable Overlapping Coalitions</h3>
+                <h4>Stable Overlapping Coalitions</h4>
                 <p>Analyzes a coalition formation game in which rational clients can join multiple groups and combine local and coalition models. It constructs stable structures where clients have no incentive to deviate under the game’s rules.</p>
                 <div class="resource-links">
                   <a href="https://doi.org/10.1109/TMC.2026.3668791" aria-label="TMC 2026 paper: Toward Personalized Federated Learning via Overlapping Coalition Formation Game">TMC 2026</a>
@@ -382,7 +382,7 @@
                   <span>First author</span>
                   <a class="citation-count" href="https://scholar.google.com/citations?user=we9w2qAAAAAJ&amp;hl=en" aria-label="460 total citations on Google Scholar for INFOCOM 2021 and JSAC 2021">460 total citations</a>
                 </div>
-                <h3>Cost-Effective Federated Learning</h3>
+                <h4>Cost-Effective Federated Learning</h4>
                 <p>Jointly selects the number of participating clients and local training steps per round to minimize a weighted combination of total training time and device energy consumption.</p>
                 <div class="resource-links">
                   <a href="https://arxiv.org/abs/2012.08336" aria-label="INFOCOM 2021 paper: Cost-Effective Federated Learning Design">INFOCOM 2021</a>
@@ -399,7 +399,7 @@
                   <span>First author</span>
                   <a class="citation-count" href="https://scholar.google.com/citations?user=we9w2qAAAAAJ&amp;hl=en" aria-label="395 total citations on Google Scholar for INFOCOM 2022 and TMC 2024">395 total citations</a>
                 </div>
-                <h3>Adaptive Client Sampling</h3>
+                <h4>Adaptive Client Sampling</h4>
                 <p>Designs adaptive client sampling to minimize wall-clock training time by balancing round duration, shaped by compute and communication resources, with the number of rounds needed for convergence, shaped by data quantity and quality.</p>
                 <div class="resource-links">
                   <a href="https://arxiv.org/abs/2112.11256" aria-label="INFOCOM 2022 paper: Tackling System and Statistical Heterogeneity for Federated Learning with Adaptive Client Sampling">INFOCOM 2022</a>
@@ -412,7 +412,7 @@
                 <img src="assets/thumbnails/fl-6g-networks-800.webp" srcset="assets/thumbnails/fl-6g-networks-400.webp 400w, assets/thumbnails/fl-6g-networks-800.webp 800w, assets/thumbnails/fl-6g-networks-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="Federated learning in heterogeneous 6G networks, with local updates from drones, IoT devices, vehicles, and phones aggregated by a server" width="1608" height="1096" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <h3>Federated Learning in 6G Networks</h3>
+                <h4>Federated Learning in 6G Networks</h4>
                 <p>Examines how incentive mechanisms, network resource allocation, and model personalization can make federated learning more effective across edge devices with different capabilities and data distributions in future 6G networks.</p>
                 <div class="resource-links">
                   <a href="https://doi.org/10.1109/MNET.006.2200437" aria-label="IEEE Network 2023 paper: Optimization Design for Federated Learning in Heterogeneous 6G Networks">IEEE Network 2023</a>
@@ -424,7 +424,7 @@
                 <img src="assets/thumbnails/fednp-800.webp" srcset="assets/thumbnails/fednp-400.webp 400w, assets/thumbnails/fednp-800.webp 800w, assets/thumbnails/fednp-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="FednP partitions the client set, aggregates predictions from subset models, and retrains only subsets containing the client to unlearn" width="1758" height="1325" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <h3>Federated Unlearning Optimization</h3>
+                <h4>Federated Unlearning Optimization</h4>
                 <p>Trains models on subsets from multiple client partitions and combines their predictions to improve accuracy. When clients withdraw, retraining is limited to models that used those clients’ data.</p>
                 <div class="resource-links">
                   <a href="https://doi.org/10.1109/TMC.2025.3586441" aria-label="TMC 2025 paper: FednP: Federated Unlearning With Multiple Client Set Partitions">TMC 2025</a>
@@ -436,7 +436,7 @@
                 <img src="assets/thumbnails/prifairfed-800.webp" srcset="assets/thumbnails/prifairfed-400.webp 400w, assets/thumbnails/prifairfed-800.webp 800w, assets/thumbnails/prifairfed-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 999px) calc((100vw - 104px) / 2), 320px" alt="PriFairFed workflow for privacy-budget allocation, client-side perturbation and training, and server aggregation" width="1559" height="974" loading="lazy" decoding="async">
               </a>
               <div class="project-body">
-                <h3>Client-Level Fairness in Federated Learning</h3>
+                <h4>Client-Level Fairness in Federated Learning</h4>
                 <p>Uses federated analytics to set client-specific noise levels based on how sensitive each client is to perturbation, reducing differences in model performance across clients while maintaining local differential privacy.</p>
                 <div class="resource-links">
                   <a href="https://doi.org/10.1109/TMC.2024.3516813" aria-label="TMC 2025 paper: PriFairFed: A Local Differentially Private Federated Learning Algorithm for Client-Level Fairness">TMC 2025</a>
@@ -445,7 +445,7 @@
             </article>
           </div>
         </details>
-      </div>
+      </section>
     </section>
 
     <section class="section" id="publications" aria-labelledby="publications-title">
@@ -454,76 +454,84 @@
         <a class="text-link section-action" href="publications.html">Full publication list <svg class="link-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></a>
       </div>
       <p class="publication-note">Selected publications in recent years. <span class="student-author">Underlined authors</span> are students I have supervised or co-supervised. * Corresponding author. ‡ Co-first authors.</p>
-      <ol class="publication-list">
-        <li class="publication">
-          <div class="venue"><strong>SenSys</strong><span>2027</span></div>
-          <div><h3><a href="https://arxiv.org/abs/2512.08211">MobileFineTuner: A Mobile-Native Framework for On-Device LLM Fine-Tuning in Real-World Embedded AI Applications</a></h3><p class="authors"><span class="student-author">J. Geng, L. Zhao, Y. Lu</span>, <strong>B. Luo*</strong></p></div>
-        </li>
-        <li class="publication" id="mobihoc-demo-2026">
-          <div class="venue"><strong>MobiHoc</strong><span>2026 · Demo</span><a class="publication-award" href="https://www.sigmobile.org/mobihoc/2026/awards.html">Best Demo Award</a></div>
-          <div><h3><a href="https://dl.acm.org/doi/10.1145/3842721.3850096">Demo: Multimodal Stress Monitoring with Split Federated Fine-Tuning on Mobile Devices</a></h3><p class="authors"><span class="student-author">Q. Guo, Q. Xu, J. Geng</span>, <strong>B. Luo</strong>, X. Chen*</p></div>
-        </li>
-        <li class="publication">
-          <div class="venue"><strong>NeurIPS</strong><span>2026</span></div>
-          <div><h3><a href="https://arxiv.org/abs/2605.07313">When Stored Evidence Stops Being Usable: Scale-Conditioned Evaluation of Agent Memory</a></h3><p class="authors"><span class="student-author">J. Shao, Y. Lu, Y. Zhang</span>, <strong>B. Luo*</strong></p></div>
-        </li>
-        <li class="publication">
-          <div class="venue"><strong>MobiHoc</strong><span>2026</span></div>
-          <div><h3><a href="https://arxiv.org/pdf/2609.01457">Just Talk Once: Communication-Efficient Split Federated LLM Fine-Tuning on Edge Devices</a></h3><p class="authors"><span class="student-author">J. Geng</span>, X. Chen, <strong>B. Luo*</strong></p></div>
-        </li>
-        <li class="publication">
-          <div class="venue"><strong>ICLR</strong><span>2026</span></div>
-          <div><h3><a href="https://arxiv.org/pdf/2509.22391">Do LLM Agents Know How to Ground, Recover, and Assess? Evaluating Epistemic Competence in Information-Seeking Agents</a></h3><p class="authors"><span class="student-author">J. Shao, Y. Lin, M. Lohani</span>, Y. Miao, <strong>B. Luo*</strong></p></div>
-        </li>
-        <li class="publication">
-          <div class="venue"><strong>MobiCom</strong><span>2026 · WiP</span></div>
-          <div><h3><a href="https://dl.acm.org/doi/abs/10.1145/3795866.3844767">WiP: MobileRLHF: Towards Privacy-Preserving and Self-Improving LLM-Based Local Health Agents on Smartphones via Federated RLHF</a></h3><p class="authors"><span class="student-author">J. Geng, L. Ju, L. Zhao, G. Lee</span>, <strong>B. Luo*</strong></p></div>
-        </li>
-        <li class="publication" id="fednp-2025">
-          <div class="venue"><strong>TMC</strong><span>2025</span></div>
-          <div><h3><a href="https://doi.org/10.1109/TMC.2025.3586441">FednP: Federated Unlearning With Multiple Client Set Partitions</a></h3><p class="authors">J. Jia*, <span class="student-author">W. Zhu</span>, <strong>B. Luo*</strong>, X. Lin, L. Ma</p></div>
-        </li>
-        <li class="publication" id="mobihoc-2025">
-          <div class="venue"><strong>MobiHoc</strong><span>2025</span></div>
-          <div><h3><a href="https://arxiv.org/abs/2410.15045">Beyond Right to be Forgotten: Managing Heterogeneity Side Effects Through Strategic Incentives</a></h3><p class="authors"><span class="student-author">J. Shao</span>, T. Lin, X. Zhang, Q. Yang, <strong>B. Luo*</strong></p></div>
-        </li>
-        <li class="publication">
-          <div class="venue"><strong>TMC</strong><span>2024</span></div>
-          <div><h3><a href="https://ieeexplore.ieee.org/document/10443546">Adaptive Heterogeneous Client Sampling for Federated Learning over Wireless Networks</a></h3><p class="authors"><strong>B. Luo</strong>, W. Xiao, S. Wang, J. Huang*, L. Tassiulas</p></div>
-        </li>
-        <li class="publication" id="tmc-mechanism-2024">
-          <div class="venue"><strong>TMC</strong><span>2024</span></div>
-          <div><h3><a href="https://ieeexplore.ieee.org/document/10476711">Optimal Mechanism Design for Heterogeneous Client Sampling in Federated Learning</a></h3><p class="authors">G. Liao<sup>‡</sup>, <strong>B. Luo<sup>‡</sup></strong>, Y. Feng, M. Zhang, X. Chen</p></div>
-        </li>
-        <li class="publication" id="fedcampus-demo-2024">
-          <div class="venue"><strong>MobiHoc</strong><span>2024 · Demo</span></div>
-          <div><h3><a href="https://dl.acm.org/doi/abs/10.1145/3641512.3690630">Demo: FedCampus: A Real-world Privacy-preserving Mobile Application for Smart Campus via Federated Learning &amp; Analytics</a></h3><p class="authors"><span class="student-author">J. Geng</span>, <span class="student-author">B. Tang</span>, <span class="student-author">B. Zhang</span>, <span class="student-author">J. Shao</span>, <strong>B. Luo</strong></p></div>
-        </li>
-        <li class="publication" id="fedkit-demo-2024">
-          <div class="venue"><strong>INFOCOM</strong><span>2024 · Demo</span></div>
-          <div><h3><a href="https://arxiv.org/abs/2402.10464">Demo: FedKit: Enabling Cross-Platform Federated Learning for Android and iOS</a></h3><p class="authors"><span class="student-author">S. He</span>, <span class="student-author">B. Tang</span>, <span class="student-author">B. Zhang</span>, <span class="student-author">J. Shao</span>, X. Ouyang, D. N. Nugraha, <strong>B. Luo</strong></p></div>
-        </li>
-        <li class="publication" id="icdcs-2023">
-          <div class="venue"><strong>ICDCS</strong><span>2023</span></div>
-          <div><h3><a href="https://arxiv.org/abs/2304.07981">Incentive Mechanism Design for Unbiased Federated Learning with Randomized Client Participation</a></h3><p class="authors"><strong>B. Luo</strong>, Y. Feng, S. Wang, J. Huang*, L. Tassiulas</p></div>
-        </li>
-        <li class="publication" id="network-2023">
-          <div class="venue"><strong>Network</strong><span>2023</span></div>
-          <div><h3><a href="https://doi.org/10.1109/MNET.006.2200437">Optimization Design for Federated Learning in Heterogeneous 6G Networks</a></h3><p class="authors"><strong>B. Luo</strong>, P. Han, P. Sun, X. Ouyang, N. Ding, J. Huang*</p></div>
-        </li>
-        <li class="publication" id="infocom-2022">
-          <div class="venue"><strong>INFOCOM</strong><span>2022</span><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=10257931897281271300" aria-label="347 citations on Google Scholar for INFOCOM 2022">347 citations</a></div>
-          <div><h3><a href="https://arxiv.org/abs/2112.11256">Tackling System and Statistical Heterogeneity for Federated Learning with Adaptive Client Sampling</a></h3><p class="authors"><strong>B. Luo</strong>, W. Xiao, S. Wang, J. Huang*, L. Tassiulas</p></div>
-        </li>
-        <li class="publication" id="infocom-2021">
-          <div class="venue"><strong>INFOCOM</strong><span>2021</span><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=14323626604230759948" aria-label="311 citations on Google Scholar for INFOCOM 2021">311 citations</a></div>
-          <div><h3><a href="https://arxiv.org/abs/2012.08336">Cost-Effective Federated Learning Design</a></h3><p class="authors"><strong>B. Luo</strong>, X. Li, S. Wang, J. Huang*, L. Tassiulas</p></div>
-        </li>
-        <li class="publication" id="jsac-2021">
-          <div class="venue"><strong>JSAC</strong><span>2021</span><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=17198057883378136606" aria-label="149 citations on Google Scholar for JSAC 2021">149 citations</a></div>
-          <div><h3><a href="https://arxiv.org/abs/2109.05411">Cost-Effective Federated Learning in Mobile Edge Networks</a></h3><p class="authors"><strong>B. Luo</strong>, X. Li, S. Wang, J. Huang*, L. Tassiulas</p></div>
-        </li>
-      </ol>
+      <section class="publication-group" aria-labelledby="selected-papers-title">
+        <h3 class="subsection-title" id="selected-papers-title">Selected Conference &amp; Journal Papers</h3>
+        <ol class="publication-list">
+          <li class="publication">
+            <div class="venue"><strong>SenSys</strong><span>2027</span></div>
+            <div><h4><a href="https://arxiv.org/abs/2512.08211">MobileFineTuner: A Mobile-Native Framework for On-Device LLM Fine-Tuning in Real-World Embedded AI Applications</a></h4><p class="authors"><span class="student-author">J. Geng, L. Zhao, Y. Lu</span>, <strong>B. Luo*</strong></p></div>
+          </li>
+          <li class="publication">
+            <div class="venue"><strong>NeurIPS</strong><span>2026</span></div>
+            <div><h4><a href="https://arxiv.org/abs/2605.07313">When Stored Evidence Stops Being Usable: Scale-Conditioned Evaluation of Agent Memory</a></h4><p class="authors"><span class="student-author">J. Shao, Y. Lu, Y. Zhang</span>, <strong>B. Luo*</strong></p></div>
+          </li>
+          <li class="publication">
+            <div class="venue"><strong>MobiHoc</strong><span>2026</span></div>
+            <div><h4><a href="https://arxiv.org/pdf/2609.01457">Just Talk Once: Communication-Efficient Split Federated LLM Fine-Tuning on Edge Devices</a></h4><p class="authors"><span class="student-author">J. Geng</span>, X. Chen, <strong>B. Luo*</strong></p></div>
+          </li>
+          <li class="publication">
+            <div class="venue"><strong>ICLR</strong><span>2026</span></div>
+            <div><h4><a href="https://arxiv.org/pdf/2509.22391">Do LLM Agents Know How to Ground, Recover, and Assess? Evaluating Epistemic Competence in Information-Seeking Agents</a></h4><p class="authors"><span class="student-author">J. Shao, Y. Lin, M. Lohani</span>, Y. Miao, <strong>B. Luo*</strong></p></div>
+          </li>
+          <li class="publication" id="fednp-2025">
+            <div class="venue"><strong>TMC</strong><span>2025</span></div>
+            <div><h4><a href="https://doi.org/10.1109/TMC.2025.3586441">FednP: Federated Unlearning With Multiple Client Set Partitions</a></h4><p class="authors">J. Jia*, <span class="student-author">W. Zhu</span>, <strong>B. Luo*</strong>, X. Lin, L. Ma</p></div>
+          </li>
+          <li class="publication" id="mobihoc-2025">
+            <div class="venue"><strong>MobiHoc</strong><span>2025</span></div>
+            <div><h4><a href="https://arxiv.org/abs/2410.15045">Beyond Right to be Forgotten: Managing Heterogeneity Side Effects Through Strategic Incentives</a></h4><p class="authors"><span class="student-author">J. Shao</span>, T. Lin, X. Zhang, Q. Yang, <strong>B. Luo*</strong></p></div>
+          </li>
+          <li class="publication">
+            <div class="venue"><strong>TMC</strong><span>2024</span></div>
+            <div><h4><a href="https://ieeexplore.ieee.org/document/10443546">Adaptive Heterogeneous Client Sampling for Federated Learning over Wireless Networks</a></h4><p class="authors"><strong>B. Luo</strong>, W. Xiao, S. Wang, J. Huang*, L. Tassiulas</p></div>
+          </li>
+          <li class="publication" id="tmc-mechanism-2024">
+            <div class="venue"><strong>TMC</strong><span>2024</span></div>
+            <div><h4><a href="https://ieeexplore.ieee.org/document/10476711">Optimal Mechanism Design for Heterogeneous Client Sampling in Federated Learning</a></h4><p class="authors">G. Liao<sup>‡</sup>, <strong>B. Luo<sup>‡</sup></strong>, Y. Feng, M. Zhang, X. Chen</p></div>
+          </li>
+          <li class="publication" id="icdcs-2023">
+            <div class="venue"><strong>ICDCS</strong><span>2023</span></div>
+            <div><h4><a href="https://arxiv.org/abs/2304.07981">Incentive Mechanism Design for Unbiased Federated Learning with Randomized Client Participation</a></h4><p class="authors"><strong>B. Luo</strong>, Y. Feng, S. Wang, J. Huang*, L. Tassiulas</p></div>
+          </li>
+          <li class="publication" id="network-2023">
+            <div class="venue"><strong>Network</strong><span>2023</span></div>
+            <div><h4><a href="https://doi.org/10.1109/MNET.006.2200437">Optimization Design for Federated Learning in Heterogeneous 6G Networks</a></h4><p class="authors"><strong>B. Luo</strong>, P. Han, P. Sun, X. Ouyang, N. Ding, J. Huang*</p></div>
+          </li>
+          <li class="publication" id="infocom-2022">
+            <div class="venue"><strong>INFOCOM</strong><span>2022</span><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=10257931897281271300" aria-label="347 citations on Google Scholar for INFOCOM 2022">347 citations</a></div>
+            <div><h4><a href="https://arxiv.org/abs/2112.11256">Tackling System and Statistical Heterogeneity for Federated Learning with Adaptive Client Sampling</a></h4><p class="authors"><strong>B. Luo</strong>, W. Xiao, S. Wang, J. Huang*, L. Tassiulas</p></div>
+          </li>
+          <li class="publication" id="infocom-2021">
+            <div class="venue"><strong>INFOCOM</strong><span>2021</span><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=14323626604230759948" aria-label="311 citations on Google Scholar for INFOCOM 2021">311 citations</a></div>
+            <div><h4><a href="https://arxiv.org/abs/2012.08336">Cost-Effective Federated Learning Design</a></h4><p class="authors"><strong>B. Luo</strong>, X. Li, S. Wang, J. Huang*, L. Tassiulas</p></div>
+          </li>
+          <li class="publication" id="jsac-2021">
+            <div class="venue"><strong>JSAC</strong><span>2021</span><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=17198057883378136606" aria-label="149 citations on Google Scholar for JSAC 2021">149 citations</a></div>
+            <div><h4><a href="https://arxiv.org/abs/2109.05411">Cost-Effective Federated Learning in Mobile Edge Networks</a></h4><p class="authors"><strong>B. Luo</strong>, X. Li, S. Wang, J. Huang*, L. Tassiulas</p></div>
+          </li>
+        </ol>
+      </section>
+      <section class="publication-group" aria-labelledby="selected-system-work-title">
+        <h3 class="subsection-title" id="selected-system-work-title">Selected System Demos &amp; Work-in-Progress</h3>
+        <ol class="publication-list">
+          <li class="publication" id="mobihoc-demo-2026">
+            <div class="venue"><strong>MobiHoc</strong><span>2026 · Demo</span><a class="publication-award" href="https://www.sigmobile.org/mobihoc/2026/awards.html">Best Demo Award</a></div>
+            <div><h4><a href="https://dl.acm.org/doi/10.1145/3842721.3850096">Demo: Multimodal Stress Monitoring with Split Federated Fine-Tuning on Mobile Devices</a></h4><p class="authors"><span class="student-author">Q. Guo, Q. Xu, J. Geng</span>, <strong>B. Luo</strong>, X. Chen*</p></div>
+          </li>
+          <li class="publication">
+            <div class="venue"><strong>MobiCom</strong><span>2026 · WiP</span></div>
+            <div><h4><a href="https://dl.acm.org/doi/abs/10.1145/3795866.3844767">WiP: MobileRLHF: Towards Privacy-Preserving and Self-Improving LLM-Based Local Health Agents on Smartphones via Federated RLHF</a></h4><p class="authors"><span class="student-author">J. Geng, L. Ju, L. Zhao, G. Lee</span>, <strong>B. Luo*</strong></p></div>
+          </li>
+          <li class="publication" id="fedcampus-demo-2024">
+            <div class="venue"><strong>MobiHoc</strong><span>2024 · Demo</span></div>
+            <div><h4><a href="https://dl.acm.org/doi/abs/10.1145/3641512.3690630">Demo: FedCampus: A Real-world Privacy-preserving Mobile Application for Smart Campus via Federated Learning &amp; Analytics</a></h4><p class="authors"><span class="student-author">J. Geng</span>, <span class="student-author">B. Tang</span>, <span class="student-author">B. Zhang</span>, <span class="student-author">J. Shao</span>, <strong>B. Luo</strong></p></div>
+          </li>
+          <li class="publication" id="fedkit-demo-2024">
+            <div class="venue"><strong>INFOCOM</strong><span>2024 · Demo</span></div>
+            <div><h4><a href="https://arxiv.org/abs/2402.10464">Demo: FedKit: Enabling Cross-Platform Federated Learning for Android and iOS</a></h4><p class="authors"><span class="student-author">S. He</span>, <span class="student-author">B. Tang</span>, <span class="student-author">B. Zhang</span>, <span class="student-author">J. Shao</span>, X. Ouyang, D. N. Nugraha, <strong>B. Luo</strong></p></div>
+          </li>
+        </ol>
+      </section>
       <div class="publication-footer"><a class="publication-more" href="publications.html">Full Publication List <span aria-hidden="true">→</span></a></div>
     </section>
 
@@ -573,14 +581,14 @@
       </section>
 
       <div class="group-alumni">
-      <details class="disclosure" id="masters-alumni">
+      <details class="disclosure" id="masters-alumni" open>
         <summary>Previously supervised master’s students</summary>
         <div class="alumni-grid">
           <p><strong>Mingxi Li</strong><span>Now at Z.ai</span></p>
           <p><strong>Ruojun Zhou</strong><span>Now at Shanghai AI Lab</span></p>
         </div>
       </details>
-      <details class="disclosure">
+      <details class="disclosure" open>
         <summary>Previously supervised undergraduate students</summary>
         <div class="alumni-grid">
           <p><strong>Wenli Xiao</strong><span>PhD at Carnegie Mellon University</span></p>
