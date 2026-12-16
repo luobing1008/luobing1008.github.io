@@ -100,7 +100,7 @@
     } catch {
       return;
     }
-    const disclosure = target?.closest(".research-disclosure, .teaching-events");
+    const disclosure = target?.closest(".research-disclosure, details.teaching-subsection");
     if (!disclosure) return;
     disclosure.open = true;
     target.scrollIntoView({ block: "start" });
