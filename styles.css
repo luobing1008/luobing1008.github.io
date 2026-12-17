@@ -134,6 +134,7 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .publication-list { list-style: none; margin: 0; padding: 0; }
 .publication-group.disclosure > .publication-list { padding-bottom: 12px; }
 .publication { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 24px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+:where(#publications) .publication { padding-block: 8px; }
 .publication:last-child { border-bottom: none; padding-bottom: 0; }
 .publication-footer { display: flex; justify-content: flex-start; margin-top: 16px; }
 .publication-more { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 8px 16px; border: 1px solid var(--blue); border-radius: 4px; font-size: .9375rem; font-weight: 600; }
@@ -141,6 +142,7 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .venue { color: var(--blue); font-size: .875rem; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding-top: 2px; }
 .venue span { color: var(--muted); font-size: .8125rem; }
 .publication :is(h3, h4) { font-size: 1rem; line-height: 1.5; font-weight: 600; margin-bottom: 3px; }
+:where(#publications) .publication h4 { margin-bottom: 2px; }
 .authors { font-size: .9375rem; line-height: 1.5; }
 .citation-count { display: inline-block; color: var(--blue); background: #edf2f8; border: 1px solid #d8e2f0; border-radius: 3px; font-size: .75rem; font-weight: 600; padding: 2px 5px; margin-top: 3px; white-space: nowrap; }
 .venue .publication-award { display: inline-block; max-width: 100%; color: #b42318; background: #fff4f2; border: 1px solid #efc5bf; border-radius: 3px; font-size: .75rem; font-weight: 600; line-height: 1.35; padding: 2px 5px; margin-top: 3px; }
