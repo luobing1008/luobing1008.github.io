@@ -129,8 +129,10 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .publication-note { color: var(--muted); font-size: .875rem; margin-top: -3px; margin-bottom: 8px; }
 .publication-group + .publication-group { margin-top: 14px; border-top: 1px solid var(--line); }
 .publication-group > .subsection-title { color: var(--blue); line-height: 1.4; margin-bottom: 2px; }
+.publication-group > summary > .subsection-title { display: inline; color: inherit; line-height: 1.4; }
 .student-author { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: #929292; text-underline-offset: 3px; }
 .publication-list { list-style: none; margin: 0; padding: 0; }
+.publication-group.disclosure > .publication-list { padding-bottom: 12px; }
 .publication { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 24px; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .publication:last-child { border-bottom: none; padding-bottom: 0; }
 .publication-footer { display: flex; justify-content: flex-start; margin-top: 16px; }
@@ -318,7 +320,7 @@ body.video-open { overflow: hidden; }
   .project-grid, .featured-grid, .event-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 15px; }
   .project-body { padding: 15px; }
   .project-body h3, .project-body h4 { font-size: 14pt; }
-  .disclosure:not(.teaching-subsection) { display: none; }
-  .teaching-grants::details-content { content-visibility: visible; }
+  .disclosure:not(.teaching-subsection, .publication-group) { display: none; }
+  .teaching-grants::details-content, .publication-group::details-content { content-visibility: visible; }
   a { color: inherit; }
 }

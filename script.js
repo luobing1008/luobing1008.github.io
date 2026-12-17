@@ -100,7 +100,7 @@
     } catch {
       return;
     }
-    const disclosure = target?.closest(".research-disclosure, details.teaching-subsection");
+    const disclosure = target?.closest(".research-disclosure, details.teaching-subsection, details.publication-group");
     if (!disclosure) return;
     disclosure.open = true;
     target.scrollIntoView({ block: "start" });
