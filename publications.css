@@ -13,8 +13,9 @@
 .year-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 4px; }
 .year-heading h2 { color: var(--blue); font-size: 1.5rem; }
 .year-heading > a { font-size: .75rem; color: var(--muted); padding: 6px 0; }
-.publications-page .publication { grid-template-columns: 94px minmax(0,1fr); gap: 18px; }
+.publications-page .publication { grid-template-columns: 94px minmax(0,1fr); gap: 18px; padding-block: 12px; }
 .publications-page .publication > div:last-child { min-width: 0; overflow-wrap: anywhere; }
+.publications-page .publication h3 { font-size: 1rem; font-weight: 600; line-height: 1.4; margin-bottom: 4px; text-wrap: balance; }
 .publications-page .venue { line-height: 1.4; }
 .archive-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; border-top: 1px solid var(--line); padding: 16px 0; font-size: .875rem; }
 .archive-footer a { padding: 8px 0; }
@@ -29,6 +30,9 @@
   .publications-page .publication { grid-template-columns: 1fr; gap: 4px; }
   .publications-page .venue { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 8px; }
   .publications-page .citation-count { margin-top: 0; }
+}
+@media (min-width: 361px) and (max-width: 480px) {
+  .publications-page .publication h3:not(:has(.title-phrase)) { text-wrap: pretty; }
 }
 @media print {
   .archive-links, .year-heading > a, .archive-footer { display: none; }
