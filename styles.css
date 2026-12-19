@@ -20,7 +20,11 @@ body { margin: 0; background: var(--page); color: var(--text); font-family: var(
 img, video { max-width: 100%; display: block; }
 a { color: var(--blue); text-decoration: none; text-underline-offset: 4px; }
 a:hover { color: var(--blue-dark); text-decoration: underline; }
-.bio a, .recruiting-note a, .news-list a, .section-intro a, .person a, .student-project-list a, .service-content a { text-decoration: underline; }
+:is(.bio, .recruiting-note, .news-list, .section-intro, .person, .student-project-list, .teaching-grant-list, .service-content) a {
+  text-decoration: underline 1px #9eacc6;
+  text-underline-offset: 3px;
+}
+:is(.bio, .recruiting-note, .news-list, .section-intro, .person, .student-project-list, .teaching-grant-list, .service-content) a:is(:hover, :focus-visible) { text-decoration-color: var(--blue); }
 .link-arrow { display: none; }
 button { font: inherit; }
 a, button, summary { -webkit-tap-highlight-color: transparent; }
@@ -70,7 +74,7 @@ nav a:hover, nav a[aria-current="location"] { color: var(--blue); text-decoratio
 h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height: 1.3; }
 .section-intro { max-width: 880px; }
 .research-vision { margin-bottom: 16px; }
-.text-link { font-size: .875rem; color: var(--blue); }
+.text-link { font-size: .875rem; font-weight: 500; color: var(--blue); }
 .section-action { flex-shrink: 0; }
 .project-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px 20px; }
 .more-research { margin-top: 16px; }
@@ -119,13 +123,11 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .featured-grid .art-foot { font-size: 8px; margin-top: 8px; }
 .featured-grid .art-nodes { width: 70px; right: 16px; }
 .news-list { list-style: none; padding: 0; margin: 0; line-height: 1.5; }
-.news-list a { text-decoration-color: #8292ad; }
-.news-list a:hover, .news-list a:focus-visible { text-decoration-color: var(--blue); }
 .news-list li { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 24px; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .news-list li:first-child { padding-top: 0; }
 .news-list li:last-child { border-bottom: 0; padding-bottom: 0; }
 .news-list time { font-size: .875rem; color: var(--muted); padding-top: 2px; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.news-archive { margin-top: 14px; }
+.news-archive.disclosure { margin-top: 14px; border-bottom: 0; }
 .news-archive .news-year { font-size: 1rem; margin: 12px 0 4px; }
 .news-archive .news-list { padding-bottom: 12px; }
 .publication-note { color: var(--muted); font-size: .875rem; margin-top: -3px; margin-bottom: 8px; }
@@ -167,12 +169,13 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .student-project-list { margin: 0; padding: 0; font-size: .9375rem; }
 .student-project-name { font-size: .9375rem; font-weight: 600; line-height: 1.5; }
 .student-project-name a { white-space: nowrap; }
-.student-names { display: flex; flex-wrap: wrap; gap: 3px 12px; list-style: none; margin: 0; padding: 0; }
+.student-names { display: flex; flex-wrap: wrap; gap: 3px 8px; list-style: none; margin: 0; padding: 0; }
 .student-names li { white-space: nowrap; }
 .student-names li:not(:last-child)::after { content: ","; }
 .alumni-contributors { grid-column: 2; color: var(--muted); font-size: .8125rem; margin-top: 2px; }
 .alumni-name { white-space: nowrap; }
 .group-alumni { margin-top: 20px; }
+.group-alumni > .disclosure:last-child { border-bottom: 0; }
 .disclosure { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .disclosure summary { cursor: pointer; color: var(--blue); font-size: .9375rem; padding: 12px 3px; }
 .disclosure-count { color: var(--muted); font-size: .8125rem; margin-left: 7px; }
@@ -192,7 +195,7 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .course:last-child { padding-bottom: 0; border-bottom: 0; }
 .course-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 4px 20px; }
 .course-heading h4 { font-size: 1rem; font-weight: 600; line-height: 1.5; }
-.course-code { color: var(--blue); margin-right: 8px; white-space: nowrap; }
+.course-code, .course-program { color: var(--blue); margin-right: 8px; white-space: nowrap; }
 .course-name { display: inline-block; }
 .course-offering { flex-shrink: 0; color: var(--muted); font-size: .875rem; }
 .teaching-grants h3 span { color: var(--muted); font-size: .875rem; font-weight: 400; white-space: nowrap; }
@@ -202,7 +205,6 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .teaching-grant-list li:last-child { padding-bottom: 0; border-bottom: 0; }
 .grant-year { color: var(--muted); font-variant-numeric: tabular-nums; }
 .teaching-grant-list strong { color: var(--blue); }
-.teaching-grant-list a { text-decoration: underline; }
 .events-intro { margin: 0 0 12px; color: var(--muted); font-size: .8125rem; }
 .event-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; }
 .event-card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 4px; }
@@ -213,7 +215,7 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .event-body h4 { color: var(--blue); font-size: 1rem; font-weight: 600; line-height: 1.35; margin-bottom: 5px; }
 .event-body > p { font-size: .875rem; line-height: 1.45; }
 .event-links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: auto; padding-top: 6px; font-size: .875rem; }
-.event-links a { text-decoration: underline; padding: 4px 0; }
+.event-links a { font-weight: 500; padding: 4px 0; }
 .disclosure + .disclosure { border-top: 0; }
 .service-group { display: grid; grid-template-columns: 206px minmax(0,1fr); gap: 12px 24px; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .service-group:first-child { padding-top: 0; }
@@ -262,6 +264,9 @@ body.video-open { overflow: hidden; }
   nav a { font-size: 1.0625rem; }
   .art-nodes { width: 85px; right: 20px; }
 }
+@media screen and (min-width: 801px) {
+  .course-code { display: inline-block; min-width: 5rem; }
+}
 @media (max-width: 700px) {
   .container { padding-left: 20px; padding-right: 20px; }
   .hero { grid-template-columns: clamp(84px,20vw,124px) minmax(0,1fr); gap: 0 20px; align-items: start; padding: 16px 0; }
@@ -300,7 +305,7 @@ body.video-open { overflow: hidden; }
 @media (max-width: 480px) {
   .profile-links { display: grid; grid-template-columns: repeat(2,minmax(0,max-content)); }
   .profile-links a { white-space: normal; overflow-wrap: anywhere; }
-  .course-code { white-space: normal; }
+  .course-code, .course-program { white-space: normal; }
   .publication-more { width: 100%; }
   .news-list li, .publication { grid-template-columns: 1fr; gap: 3px; }
   .teaching-grant-list li { grid-template-columns: 1fr; gap: 3px; }
