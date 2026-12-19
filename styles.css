@@ -144,6 +144,8 @@ h2 { font-size: 1.625rem; font-weight: 600; letter-spacing: -.025em; line-height
 .venue span { color: var(--muted); font-size: .8125rem; }
 .publication :is(h3, h4) { font-size: 1rem; line-height: 1.5; font-weight: 600; margin-bottom: 3px; }
 :where(#publications) .publication h4 { line-height: 1.4; margin-bottom: 4px; text-wrap: balance; }
+.publication h3:has(.title-phrase) { text-wrap: balance; }
+.publication .title-phrase { white-space: nowrap; }
 .authors { font-size: .9375rem; line-height: 1.5; }
 .citation-count { display: inline-block; color: var(--blue); background: #edf2f8; border: 1px solid #d8e2f0; border-radius: 3px; font-size: .75rem; font-weight: 600; padding: 2px 5px; margin-top: 3px; white-space: nowrap; }
 .venue .publication-award { display: inline-block; max-width: 100%; color: #b42318; background: #fff4f2; border: 1px solid #efc5bf; border-radius: 3px; font-size: .75rem; font-weight: 600; line-height: 1.35; padding: 2px 5px; margin-top: 3px; }
